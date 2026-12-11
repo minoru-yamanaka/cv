@@ -282,7 +282,7 @@ function initCertificateModal() {
                     <img class="mini-page-avatar" src="./img/perfil2.jpg" alt="Minoru Yamanaka" />
                     <div class="mini-page-heading">
                         <h4>Minoru Yamanaka</h4>
-                        <p class="mini-page-sub">Analista de Dados | Desenvolvedor | Gestão de Projetos | Business Intelligence</p>
+                        <p class="mini-page-sub">Analista de Dados, Projetos e Desenvolvedor | BI, KPIs, PMO, Scrum e Low-Code | Pós em Dados e IA (Mackenzie) e Gestão de Projetos (FAAP)</p>
                     </div>
                 </div>
 
