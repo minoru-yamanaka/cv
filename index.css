@@ -349,8 +349,8 @@ nav ul {
     display: flex;
     flex-wrap: nowrap;
     align-items: center;
-    justify-content: space-between;
-    gap: 10px;
+    justify-content: flex-start;
+    gap: 14px;
     list-style-type: none;
     text-align: left;
     padding: 0 0 12px 0;
@@ -449,8 +449,8 @@ button {
 
     nav ul {
         flex-wrap: nowrap;
-        justify-content: space-between;
-        gap: 6px;
+        justify-content: center;
+        gap: 8px;
     }
 
     nav li {
@@ -492,8 +492,8 @@ button {
     nav ul {
         display: flex;
         flex-wrap: nowrap;
-        justify-content: space-between;
-        gap: 4px;
+        justify-content: center;
+        gap: 6px;
         padding-bottom: 12px;
     }
 
@@ -553,7 +553,7 @@ button {
     }
 
     nav ul {
-        gap: 3px;
+        gap: 4px;
     }
 
     nav li {
