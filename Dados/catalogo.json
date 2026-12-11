@@ -2,12 +2,12 @@
   "versao": "1.0.0",
   "repositorio": "Dados",
   "padrao_nomenclatura": "snake_case ASCII minusculo; prefixo AAAA_instituicao_descricao.ext para documentos datados",
-  "total_documentos": 115,
+  "total_documentos": 119,
   "categorias": {
     "01_curriculos": 7,
-    "02_formacao_academica": 8,
+    "02_formacao_academica": 11,
     "03_certificacoes_fiap": 35,
-    "04_certificacoes_extensoes": 44,
+    "04_certificacoes_extensoes": 45,
     "05_cursos_corporativos_mackenzie": 13,
     "06_voluntariado": 2,
     "07_midia": 6
@@ -20,7 +20,7 @@
       "arquivo": "cv_minoru_yamanaka.pdf",
       "caminho": "Dados/01_curriculos/atual/cv_minoru_yamanaka.pdf",
       "extensao": "pdf",
-      "tamanho_bytes": 119581,
+      "tamanho_bytes": 117915,
       "origem_anterior": "CV_Minoru_Yamanaka.pdf"
     },
     {
@@ -30,7 +30,7 @@
       "arquivo": "cv_minoru_yamanaka.docx",
       "caminho": "Dados/01_curriculos/atual/cv_minoru_yamanaka.docx",
       "extensao": "docx",
-      "tamanho_bytes": 2048224,
+      "tamanho_bytes": 2033890,
       "origem_anterior": "CV_Minoru_Yamanaka.docx"
     },
     {
@@ -1162,6 +1162,46 @@
       "extensao": "svg",
       "tamanho_bytes": 450,
       "origem_anterior": "img/youtube.svg"
+    },
+    {
+      "id": "DOC-116",
+      "categoria": "02_formacao_academica",
+      "subcategoria": "educacao_basica",
+      "arquivo": "2011_ee_milton_cruzeiro_historico_ensino_fundamental.pdf",
+      "caminho": "Dados/02_formacao_academica/educacao_basica/2011_ee_milton_cruzeiro_historico_ensino_fundamental.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 647619,
+      "origem_anterior": "Dados/Ensino_Fundamental_Certificado.pdf"
+    },
+    {
+      "id": "DOC-117",
+      "categoria": "02_formacao_academica",
+      "subcategoria": "educacao_basica",
+      "arquivo": "2014_ee_milton_cruzeiro_historico_ensino_medio.pdf",
+      "caminho": "Dados/02_formacao_academica/educacao_basica/2014_ee_milton_cruzeiro_historico_ensino_medio.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 645091,
+      "origem_anterior": "Google Drive: ensino médio (1).pdf"
+    },
+    {
+      "id": "DOC-118",
+      "categoria": "02_formacao_academica",
+      "subcategoria": "tecnico",
+      "arquivo": "2024_senac_declaracao_matricula_tecnico_informatica.pdf",
+      "caminho": "Dados/02_formacao_academica/tecnico/2024_senac_declaracao_matricula_tecnico_informatica.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 613025,
+      "origem_anterior": "Dados/Declaracao_Matricula_Senac_Lapa_Tito_2024.pdf"
+    },
+    {
+      "id": "DOC-119",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "senac",
+      "arquivo": "2026_senac_desenvolvedor_mobile.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/senac/2026_senac_desenvolvedor_mobile.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 255294,
+      "origem_anterior": "Dados/04_certificacoes_extensoes/senac/2026_senac_desenvolvedor_mobile.pdf"
     }
   ]
 }

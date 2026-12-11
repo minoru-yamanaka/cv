@@ -13,13 +13,13 @@ Estrutura centralizada de documentos, certificados, currículos e mídias do por
 | Categoria | Quantidade | Descrição |
 | --- | ---: | --- |
 | `01_curriculos/` | 7 | Currículos atuais (PDF/DOCX) e versões históricas/tags |
-| `02_formacao_academica/` | 8 | Diplomas, declarações de matrícula e histórico escolar (Pós-Graduação, Graduação e Técnico) |
+| `02_formacao_academica/` | 11 | Diplomas, declarações de matrícula e históricos escolares (Pós-Graduação, Graduação, Técnico e Educação Básica) |
 | `03_certificacoes_fiap/` | 35 | Certificados da trilha FIAP Nano Courses separados por trilha temática |
-| `04_certificacoes_extensoes/` | 44 | Certificados de extensão e capacitação organizados por instituição emissora |
+| `04_certificacoes_extensoes/` | 45 | Certificados de extensão e capacitação organizados por instituição emissora |
 | `05_cursos_corporativos_mackenzie/` | 13 | Treinamentos obrigatórios e corporativos realizados no Mackenzie |
 | `06_voluntariado/` | 2 | Certificados de atuação voluntária (ESF e TDC SP) |
 | `07_midia/` | 6 | Fotos de perfil, preview do site e ícones vetoriais |
-| **Total** | **115** | **Documentos catalogados** |
+| **Total** | **119** | **Documentos catalogados** |
 
 ## Rastreabilidade (Origem → Destino)
 
@@ -140,3 +140,7 @@ Estrutura centralizada de documentos, certificados, currículos e mídias do por
 | DOC-113 | `07_midia` | `icones` | `Dados/07_midia/icones/icone_github.svg` | `img/github.svg` |
 | DOC-114 | `07_midia` | `icones` | `Dados/07_midia/icones/icone_linkedin.svg` | `img/linkedin.svg` |
 | DOC-115 | `07_midia` | `icones` | `Dados/07_midia/icones/icone_youtube.svg` | `img/youtube.svg` |
+| DOC-116 | `02_formacao_academica` | `educacao_basica` | `Dados/02_formacao_academica/educacao_basica/2011_ee_milton_cruzeiro_historico_ensino_fundamental.pdf` | `Dados/Ensino_Fundamental_Certificado.pdf` |
+| DOC-117 | `02_formacao_academica` | `educacao_basica` | `Dados/02_formacao_academica/educacao_basica/2014_ee_milton_cruzeiro_historico_ensino_medio.pdf` | `Google Drive: ensino médio (1).pdf` |
+| DOC-118 | `02_formacao_academica` | `tecnico` | `Dados/02_formacao_academica/tecnico/2024_senac_declaracao_matricula_tecnico_informatica.pdf` | `Dados/Declaracao_Matricula_Senac_Lapa_Tito_2024.pdf` |
+| DOC-119 | `04_certificacoes_extensoes` | `senac` | `Dados/04_certificacoes_extensoes/senac/2026_senac_desenvolvedor_mobile.pdf` | `Dados/04_certificacoes_extensoes/senac/2026_senac_desenvolvedor_mobile.pdf` |
