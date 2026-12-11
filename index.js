@@ -103,6 +103,7 @@ function initCertificateModal() {
     const viewerPanel = document.getElementById('cert-viewer-panel');
     const actionNewTab = document.getElementById('cert-action-newtab');
     const actionDownload = document.getElementById('cert-action-download');
+    const actionDownloadDocx = document.getElementById('cert-action-download-docx');
     const actionClose = document.getElementById('cert-action-close');
     const btnClose = document.getElementById('cert-btn-close');
     const btnMinimize = document.getElementById('cert-btn-minimize');
@@ -527,6 +528,9 @@ function initCertificateModal() {
         if (actionDownload) {
             actionDownload.classList.add('search-hidden');
         }
+        if (actionDownloadDocx) {
+            actionDownloadDocx.classList.add('search-hidden');
+        }
 
         if (menuType === 'github') {
             renderGithubPanel(href, currentToken);
@@ -628,6 +632,7 @@ function initCertificateModal() {
         const fileName = cleanPath.split('/').pop() || 'documento';
         const isImage = /\.(jpe?g|png|webp|gif)$/i.test(cleanPath);
         const isDocx = /\.docx$/i.test(cleanPath);
+        const isMainCvPdf = /^CV_Minoru_Yamanaka\.pdf$/i.test(cleanPath);
 
         if (modalTitle) {
             modalTitle.textContent = `guest@minoruyamanaka.dev: ~/${cleanPath}`;
@@ -644,7 +649,11 @@ function initCertificateModal() {
         if (actionDownload) {
             actionDownload.href = resolvedUrl;
             actionDownload.setAttribute('download', fileName);
+            actionDownload.textContent = isMainCvPdf ? '[ Baixar PDF ]' : '[ Baixar ]';
             actionDownload.classList.remove('search-hidden');
+        }
+        if (actionDownloadDocx) {
+            actionDownloadDocx.classList.toggle('search-hidden', !isMainCvPdf);
         }
 
         hideAllViewers();
@@ -656,7 +665,7 @@ function initCertificateModal() {
         } else if (isDocx) {
             renderDocxInModal(resolvedUrl, fileName, currentToken);
         } else {
-            viewerFrame.src = `${resolvedUrl}#view=FitH`;
+            viewerFrame.src = `${resolvedUrl}#view=FitH&navpanes=0&scrollbar=0`;
             viewerFrame.title = label || fileName;
             viewerFrame.classList.remove('search-hidden');
         }
