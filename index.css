@@ -68,63 +68,87 @@ body {
     box-sizing: border-box;
 }
 
-.terminal-command-line {
+/* --- Campo de Pesquisa --- */
+.search-bar {
     display: flex;
     align-items: center;
-    font-size: 14px;
+    gap: 10px;
+    background: #121212;
+    border: 1px solid #2b2b2b;
+    border-radius: 6px;
+    padding: 10px 14px;
     margin-bottom: 25px;
-    border-bottom: 1px dashed #1a1a1a;
-    padding-bottom: 15px;
-    cursor: text;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.prompt {
+.search-bar:focus-within {
+    border-color: #5BBE42;
+    box-shadow: 0 0 0 2px rgba(91, 190, 66, 0.2);
+}
+
+.search-label {
     color: #5BBE42;
     font-weight: bold;
+    font-size: 14px;
+    white-space: nowrap;
+    user-select: none;
 }
 
-.prompt-arrow {
-    color: white;
-}
-
-.prompt-dir {
-    color: #5BBE42;
-    font-weight: bold;
-}
-
-.command-wrapper {
-    display: inline-flex;
-    align-items: center;
-    position: relative;
-    margin-left: 6px;
-    flex-grow: 1;
-}
-
-#terminal-input {
+#search-input {
+    flex: 1;
+    min-width: 0;
     background: transparent;
     border: none;
     outline: none;
     color: white;
     font-family: "Kode Mono", monospace, Arial, Helvetica, sans-serif;
     font-size: 14px;
-    padding: 0;
+    padding: 2px 0;
     margin: 0;
-    caret-color: transparent; /* Oculta a caret nativa para usar a caret piscante customizada do terminal */
-    width: 20ch;
 }
 
-.cursor {
+#search-input::placeholder {
+    color: #777;
+}
+
+.search-count {
     color: #5BBE42;
-    margin-left: 1px;
-    animation: blink 1s step-end infinite;
-    font-weight: bold;
+    font-size: 12px;
+    white-space: nowrap;
     user-select: none;
-    pointer-events: none;
 }
 
-@keyframes blink {
-    from, to { color: transparent }
-    50% { color: #5BBE42 }
+.search-bar .search-clear {
+    width: auto;
+    height: auto;
+    background: transparent;
+    color: #aaa;
+    border: 1px solid #333;
+    border-radius: 4px;
+    padding: 2px 8px;
+    font-family: "Kode Mono", monospace, Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    line-height: 1.4;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.search-bar .search-clear:hover,
+.search-bar .search-clear:focus {
+    background-color: #5BBE42;
+    color: #000000;
+    border-color: #5BBE42;
+    outline: none;
+}
+
+.search-empty {
+    border: 1px dashed #5BBE42;
+    border-radius: 6px;
+    padding: 16px 18px;
+    margin-bottom: 20px;
+    color: #ccc;
+    font-size: 14px;
+    background: #121212;
 }
 
 /* --- Layout e Container --- */
@@ -456,6 +480,19 @@ button {
         word-break: break-word;
     }
     
+    .search-bar {
+        padding: 8px 10px;
+        gap: 8px;
+    }
+
+    #search-input {
+        font-size: 13px;
+    }
+
+    .search-count {
+        font-size: 11px;
+    }
+
     section {
         margin-bottom: 25px;
     }
@@ -472,61 +509,4 @@ mark.search-highlight {
 
 .search-hidden {
     display: none !important;
-}
-
-/* --- Estilos para o Modo Visual do Recrutador --- */
-.recruiter-dashboard {
-    font-family: "Kode Mono", monospace, Arial, Helvetica, sans-serif;
-    font-size: 13px;
-    line-height: 1.4;
-    color: #5BBE42; /* Verde terminal */
-    background-color: transparent;
-    border: none;
-    padding: 0;
-    margin: 20px 0;
-    white-space: pre;
-    overflow-x: auto;
-}
-
-.terminal-loader-log {
-    font-family: "Kode Mono", monospace, Arial, Helvetica, sans-serif;
-    font-size: 14px;
-    line-height: 1.8;
-    color: #5BBE42;
-    margin: 20px 0;
-}
-
-.terminal-option-line {
-    display: flex;
-    align-items: center;
-    font-size: 14px;
-    margin-top: 25px;
-    border-top: 1px dashed #1a1a1a;
-    padding-top: 20px;
-    cursor: text;
-}
-
-.option-prompt {
-    color: #5BBE42;
-    font-weight: bold;
-}
-
-#option-input {
-    background: transparent;
-    border: none;
-    outline: none;
-    color: white;
-    font-family: "Kode Mono", monospace, Arial, Helvetica, sans-serif;
-    font-size: 14px;
-    padding: 0;
-    margin: 0;
-    caret-color: transparent; /* Oculta a caret nativa */
-    width: 1ch;
-}
-
-.option-error {
-    color: #ff5f56; /* Vermelho terminal */
-    font-size: 14px;
-    margin-top: 10px;
-    font-weight: bold;
 }

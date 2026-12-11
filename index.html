@@ -23,192 +23,29 @@
             <div class="terminal-title">guest@minoruyamanaka.dev: ~</div>
         </div>
         <div class="terminal-body">
-            <div class="terminal-command-line" id="command-line-trigger">
-                <span class="prompt">guest@minoruyamanaka.dev</span><span class="prompt-arrow">:</span><span class="prompt-dir">~</span><span class="prompt-arrow">$</span>
-                <span class="command-wrapper">
-                    <input type="text" id="terminal-input" value="./visualizar_cv.sh" autocomplete="off" spellcheck="false" autofocus />
-                    <span class="cursor">|</span>
-                </span>
+            <div class="search-bar" role="search">
+                <label for="search-input" class="search-label">buscar&gt;</label>
+                <input
+                    type="text"
+                    id="search-input"
+                    placeholder="Pesquisar palavras, cursos, tecnologias, experiências..."
+                    autocomplete="off"
+                    spellcheck="false"
+                    aria-label="Pesquisar no currículo"
+                    autofocus
+                />
+                <span id="search-count" class="search-count search-hidden" aria-live="polite"></span>
+                <button type="button" id="search-clear" class="search-clear search-hidden" aria-label="Limpar pesquisa" title="Limpar (Esc)">✕</button>
             </div>
-
-            <!-- Contêiner do Modo Visual do Recrutador -->
-            <div id="recruiter-ui-container" class="search-hidden">
-                <!-- Log de inicialização animado -->
-                <div id="loader-log" class="terminal-loader-log"></div>
-                <pre id="recruiter-dashboard-raw" style="display: none;">
-[DIVIDER]
-  📊 INTERFACE DO RECRUTADOR v1.0.0                      [ MINORU Y. ]
-[DIVIDER]
-
-👤 DADOS PESSOAIS       [ Cientista de Dados & Analista de Sistemas ]
------------------
-Nome:    Minoru Yamanaka
-Local:   Barueri, SP - Brasil
-Contato: minoruyamanka@icloud.com
-Site:    https://minoru-yamanaka.github.io/cv/
-GitHub:  https://github.com/minoru-yamanaka
-LinkedIn: https://www.linkedin.com/in/minoru-yamanaka-2272a6243/
-Lattes:   http://lattes.cnpq.br/9814823967978513
-
-🚀 SOBRE MIM
-------------
-Cientista de Dados e Analista de Sistemas, com formação em ADS e Especialização Técnica em Informática para Internet. Minha trajetória é marcada pela convergência entre tecnologia, inovação e gestão, com sólida experiência em transformar dados brutos em inteligência estratégica.
-
-Atualmente, lidero a frente de Business Intelligence (BI) para o curso de Medicina do Mackenzie, onde estruturei indicadores de desempenho e metodologias ativas, estabelecendo um novo modelo de gestão baseada em dados na unidade Alphaville.
-
-Possuo domínio técnico em linguagens como Java, Python e SQL, além de sólido conhecimento em desenvolvimento web e ferramentas de análise como Power BI. Minha bagagem inclui a docência em tecnologia no SENAC SP, o que consolidou minhas habilidades de liderança e comunicação, facilitando a interação entre equipes multidisciplinares sob metodologias ágeis (Scrum/Kanban).
-
-Principais resultados:
-- Como Cientista de Dados, liderei o desenvolvimento e a implantação do sistema de avaliação para o primeiro curso de Medicina do Mackenzie em São Paulo. Por meio de soluções de Business Intelligence (BI), estruturei indicadores de desempenho acadêmico e metodologias ativas, transformando dados em inteligência estratégica para a coordenação e estabelecendo um modelo de gestão baseada em dados na unidade Alphaville.
-- No SENAC SP, ministrei aulas de Java com foco em Programação Orientada a Objetos (POO) e boas práticas. Adaptei conteúdos a diferentes níveis de conhecimento, acompanhei o progresso dos alunos e promovi um ambiente inclusivo e motivador de aprendizagem.
-- Atuei como professor voluntário de Desenvolvimento Web na ESF, ministrando aulas e colaborando na gestão e adaptação de conteúdos didáticos, promovendo um ensino acessível e alinhado aos objetivos pedagógicos e ao perfil das turmas.
-- Na Japan Society, automatizei o atendimento via WhatsApp com integração de respostas automáticas e desenvolvi planilhas em Excel para gestão de dados e análise de indicadores de performance, otimizando o suporte ao cliente e a tomada de decisões.
-
-Busco oportunidades em Gestão de Projetos (PMO), Análise de Dados ou Desenvolvimento Web, onde possa aplicar minha visão analítica para liderar iniciativas de alto impacto, otimizar processos e garantir entregas eficientes baseadas em evidências.
-
-🎓 FORMAÇÃO ACADÊMICA
----------------------
-- Pós-Graduação Lato Sensu em Inteligência Artificial e Data Science
-  Universidade Presbiteriana Mackenzie, 2026 – 2027.
-- Técnico em Informática para Internet
-  SENAC Lapa Tito, 2024 – 2026.
-- Análise e Desenvolvimento de Sistemas
-  UNICID Universidade Cidade de São Paulo, 2022 – 2024.
-
-🚀 FORMAÇÃO COMPLEMENTAR
-------------------------
-- FIAP - Nano Courses - Dez/2025 a Set/2026 - 2.240 horas.
-- Desenvolvimento de Aplicações com IA Generativa utilizando Google Antigravity (SENAI Ary Torres) - Mai/26 a Jun de 2026 - 40 horas.
-- Desenvolvedor Mobile (SENAC Lapa Tito) - Jul/24 a Set de 2025 - 500 horas.
-- Desenvolvedor Back-End (SENAC Lapa Tito) - Jul/24 a Set de 2025 - 500 horas.
-- Desenvolvedor Front-End (SENAC Lapa Tito) - Jul/24 a Jun de 2025 - 264 horas.
-- Banco de Dados para Data Science (SENAI Nadir Dias de Figueiredo) - Ago a Set de 2024 - 40 horas.
-- Office Excel (SENAI Nadir Dias de Figueiredo) - Ago de 2024 - 20 horas.
-- Implementação em Big Data (SENAI Roberto Simonsen) - Jul a Ago de 2024 - 40 horas.
-- Programação em Python para Data Science (SENAI Ary Torres) - Jul a Ago de 2024 - 60 horas.
-- POWER BI (SENAI Orlando Laviero Ferraiuolo) - Jun de 2024 - 20 horas.
-- Programação em Python (SENAI Roberto Simonsen) - Jan a Abr de 2024 - 80 horas.
-- Web Design, Front-End (SENAI josé Ephim Mindlin) - Jan a Abr de 2024 - 180 horas.
-- Oracle, Java Foundations (SENAI Mariano Ferraz) - Nov a Dez de 2023 - 120 horas.
-- Desenvolvedor de Aplicações para Android (SENAI Mariano Ferraz) - Out a Dez de 2023 - 40 horas.
-
-🏆 CERTIFICADOS DESTACADOS
--------------------------
-- Gestão de Crise (FAAP) Set/26 - 04 horas.
-- Inteligência Artificial (FAAP) Set/26 - 09 horas.
-- Metodologias Ativas (FGV) - Jan de 2026 - 1 hora.
-- Criação de assistentes de pesquisa com GPTs personalizados no ChatGPT e NotebookLM (Mackenzie) - Jan de 2026 - 4 horas.
-- Design Centrado no Usuário (PUCRS) - Jul de 2024 - 10 horas.
-- Compliance e Proteção de Dados (PUCRS) - Jul de 2024 - 10 horas.
-- Soluções Ágeis (SEBRAE) - Jul de 2024 - 24 horas.
-- Gestão de Recursos Humanos (SEBRAE) - Jul de 2024 - 15 horas.
-- Introdução à Ciência de Dados (FGV) - Jul de 2024 - 60 horas.
-- Java Foundations · Dez de 2023 - 120 horas.
-- Power BI (Fundação Bradesco) - Mai de 2023 - 5 horas.
-- Google Fundamentos do Marketing Digital (Google) - Abr de 2023 - 40 horas.
-- Projetos de Sistemas de TI (Fundação Bradesco) - Mar de 2023 - 15 horas.
-- Java · Devmedia, Set/22.
-- Programação · Devmedia, jun/22.
-- CSS · Devmedia, jun/22.
-- HTML · Devmedia, jun/22.
-
-💡 PROJETOS PESSOAIS
---------------------
-- Site CV Faculdade: Projeto acadêmico, portfólio colaborativo de currículos.
-- Calc Investimento: Projeto Calculadora de investimento de valor futuro.
-- Baralho Cigano: Aplicação Android oráculo que exibe previsões do Baralho Cigano.
-- CV Github: Meu currículo, site hospedado no GitHub.
-
-🛠️ HABILIDADES E COMPETÊNCIAS
-----------------------------
-Hard skills:
-- Java, em aplicações mobile, desenvolvidas em Android Studio.
-- HTML, CSS e JavaScript, em desenvolvimento WEB com responsividade.
-- SQL, análise de dados.
-- Metodologias Ágeis.
-
-Ferramentas:
-- Git e Changelog.
-- Prototipação (Figma), Canvas e Photoshop.
-- Suíte Office, Power BI e MySQL.
-- VS Code, Eclipse e Android Studio.
-
-Soft skills:
-- Sou proativo, colaborativo e criativo.
-- Tenho empatia, boa comunicação e sou alegre.
-- Sou flexível, dinâmico e compreensível.
-
-Interesses:
-- Desenvolvimento Front-End.
-- Desenvolvimento Mobile.
-- Web Design.
-- Prototipação de Interfaces Dinâmicas.
-- Java (Desenvolvimento Mobile).
-- Dashboard Power BI e Data storytelling.
-
-💼 EXPERIÊNCIA PROFISSIONAL
---------------------------
-• Cientista de Dados | Curso de Medicina – Mackenzie
-  INSTITUTO PRESBITERIANO MACKENZIE - São Paulo, SP · Período integral · jan de 2026 – atual.
-  - Atuação estratégica na coordenação de atividades do curso de Medicina, focada na aplicação de inteligência de dados para suporte à gestão acadêmica.
-  - Business Intelligence (BI): Desenvolvimento e manutenção de dashboards de indicadores (NPS) para a coordenação do Curso de Medicina.
-  - Análise de Dados: Transformação de dados brutos em insights acionáveis utilizando Power BI, DAX e Python.
-  - Automação e Gestão: Estruturação de planilhas e fluxos de trabalho para otimizar a coordenação de atividades e a coleta de feedbacks institucionais.
-  - Suporte à Coordenação: Colaboração direta em projetos de inteligência voltados à melhoria contínua da experiência acadêmica no campus Alphaville (CCBS).
-
-• Professor de TI em Desenvolvimento Web
-  Educação Sem Fronteiras - ESF SP 2025 · Voluntário · fev de 2025 - jan de 2026.
-  - Ministrar aulas sobre diversas tecnologias, incluindo gestão de projetos, programação e outras tecnologias.
-  - Adaptar o conteúdo das aulas para atender a diferentes níveis de conhecimento dos alunos.
-  - Desenvolver metodologias de ensino acessíveis e dinâmicas.
-  - Acompanhar o progresso dos alunos e fornecer suporte técnico e motivacional.
-  - Criar um ambiente de aprendizagem acolhedor e inclusivo, respeitando a diversidade cultural.
-
-• Assistente de Hub de Carreiras
-  The Developer's Conference - TDC SP 2024 · Voluntário · set de 2024.
-  - Assistente de Hub de Carreiras.
-  - Acompanhar as atividades da sala, dando suporte aos coordenadores e palestrantes.
-  - Recepção e conferência de crachás dos congressistas na porta da sala.
-  - Auxiliar congressistas com os horários das palestras e sinalização de salas.
-  - Auxiliar os coordenadores e palestrantes sinalizando o tempo de palestra.
-
-• Analista de E-commerce
-  Japan Society · Trainee · dez de 2020 - ago de 2021.
-  - Emissão e acompanhamento de NF de produtos vendidos via E-Commerce.
-  - Apoio no planejamento e controle do relatório de vendas do E-Commerce.
-  - Elaboração e revisão do fluxo de compras do E-Commerce.
-  - Cadastro de produtos e clientes na plataforma digital de vendas.
-  - Apoio da criação das políticas de atendimento ao cliente.
-  - Apoio no projeto de automatização do processo de vendas online via WhatsApp.
-
-[DIVIDER]
- [1] GitHub   [2] Baixar PDF   [3] Baixar DOCX   [4] Contratar   [5] Sair
-[DIVIDER]
-                </pre>
-
-                <!-- Dashboard ASCII formatado e visível no modo visual -->
-                <pre id="recruiter-dashboard" class="recruiter-dashboard search-hidden"></pre>
-
-                <!-- Prompt de opções -->
-                <div id="option-command-line" class="terminal-option-line search-hidden">
-                    <span class="option-prompt">Digite o número da opção desejada:</span>
-                    <span class="command-wrapper">
-                        <input type="text" id="option-input" value="" autocomplete="off" spellcheck="false" maxlength="1" />
-                        <span class="cursor">|</span>
-                    </span>
-                </div>
-
-                <!-- Mensagem de erro temporária para opções inválidas -->
-                <div id="option-error-message" class="option-error search-hidden"></div>
-            </div>
+            <div id="search-empty" class="search-empty search-hidden" role="status" aria-live="polite"></div>
 
             <div class="container">
                 <nav>
                     <ul>
                         <li>[ <a href="https://github.com/minoru-yamanaka">Github</a> ]</li>
-                        <li>[ <a href="https://www.linkedin.com/in/minoru-yamanaka-2272a6243/">LinkedIn</a> ]</li>
+                        <li>[ <a href="https://www.linkedin.com/in/minoru-yamanaka">LinkedIn</a> ]</li>
                         <li>[ <a href="http://lattes.cnpq.br/9814823967978513">Lattes</a> ]</li>
-                        <li>[ <a href="mailto:minoruyamanka@icloud.com">Email</a> ]</li>
+                        <li>[ <a href="mailto:minoruyamanaka@icloud.com">Email</a> ]</li>
                         <li>[ <a href="CV_Minoru_Yamanaka.pdf" download="CV_Minoru_Yamanaka.pdf">CV - PDF</a> ]</li>
                         <li>[ <a href="CV_Minoru_Yamanaka.docx" download="CV_Minoru_Yamanaka.docx">CV - DOCX</a> ]</li>
                     </ul>
@@ -217,303 +54,277 @@ Interesses:
                 <header>
                     <img src="./img/perfil2.jpg" alt="Minoru Yamanaka">
                     <div class="header-text">
-                        <h1><a href="https://github.com/minoru-yamanaka/cv/blob/main/cv_2025_COMPRIMIDO.pdf">Minoru Yamanaka</a></h1>
-                        <h2>Desenvolvedor</h2>
+                        <h1><a href="CV_Minoru_Yamanaka.pdf">Minoru Yamanaka</a></h1>
+                        <h2>Analista de Dados | Desenvolvedor | Gestão de Projetos</h2>
+                        <p>
+                            Vila Romana, São Paulo – SP · <a href="tel:+5511959473402">+55 (11) 95947-3402</a> · <a href="mailto:minoruyamanaka@icloud.com">minoruyamanaka@icloud.com</a>
+                        </p>
                     </div>
                 </header>
 
                 <main>
                     <section>
-                        <h3>Sobre mim</h3>
+                        <h3>🚀 Resumo Profissional</h3>
                         <p>
-                            Cientista de Dados e Analista de Sistemas, com formação em ADS e Especialização Técnica em Informática para Internet.
-                            Minha trajetória é marcada pela convergência entre tecnologia, inovação e gestão, com sólida experiência em transformar
-                            dados brutos em inteligência estratégica.
+                            <strong>Áreas de atuação:</strong> Analista de Dados | Desenvolvedor | Gestão de Projetos | Analista Administrativo | Analista de Negócios | Business Intelligence | Assistente Administrativo | Auxiliar Administrativo | Técnico em Informática | Administrador de Dados e Sistemas
+                        </p>
+                        <p>
+                            Analista de Dados, Cientista de Dados e Analista de Sistemas, formado em ADS e Técnico em Informática para Internet, com experiência como Assistente de Gestão e Técnico de Laboratório em rotinas de Auxiliar e Assistente Administrativo. Minha trajetória é marcada pela convergência entre tecnologia, inovação e gestão, com sólida experiência em transformar dados brutos em inteligência estratégica. Atualmente, lidero a frente de <strong>Business Intelligence (BI)</strong> para o curso de Medicina do Mackenzie, onde estruturei indicadores de desempenho e metodologias ativas, estabelecendo um novo modelo de gestão baseada em dados.
+                        </p>
+                        <p>
+                            Possuo domínio técnico em linguagens como <strong>Java, Python e SQL</strong>, além de sólido conhecimento em desenvolvimento WEB e ferramentas de análise como <strong>Power BI</strong>. Minha bagagem inclui a docência em tecnologia no SENAC SP, o que consolidou minhas habilidades de liderança e comunicação, facilitando a interação entre equipes multidisciplinares sob metodologias ágeis (Scrum/Kanban).
                         </p>
 
-                        <p>
-                            Atualmente, lidero a frente de <strong>Business Intelligence (BI)</strong> para o curso de Medicina do Mackenzie, onde
-                            estruturei indicadores de desempenho e metodologias ativas, estabelecendo um novo modelo de gestão baseada em dados na unidade Alphaville.
-                        </p>
+                        <p><strong>Contribuí com alguns resultados para as empresas:</strong></p>
+                        <ul>
+                            <li><span>Como Cientista de Dados, liderei o desenvolvimento e a implantação do sistema de avaliação para o Primeiro Curso de Medicina do Mackenzie em São Paulo. Através de soluções de Business Intelligence (BI), estruturei indicadores de desempenho acadêmico e metodologias ativas, transformando dados brutos em inteligência estratégica para a coordenação e estabelecendo um modelo de gestão baseada em dados na unidade Alphaville.</span></li>
+                            <li><span>No Senac SP, ministrando aulas de Java com foco em Programação Orientada a Objetos (POO) e boas práticas. Adaptei conteúdos a diferentes níveis de conhecimento, acompanhei o progresso dos alunos e promovi um ambiente inclusivo e motivador de aprendizagem.</span></li>
+                            <li><span>Atuei como professor voluntário de Desenvolvimento Web na ESF, ministrando aulas e colaborando na gestão e adaptação de conteúdos didáticos, promovendo um ensino acessível e adequado aos objetivos pedagógicos e ao perfil das turmas.</span></li>
+                        </ul>
 
                         <p>
-                            Possuo domínio técnico em linguagens como <strong>Java, Python e SQL</strong>, além de sólido conhecimento em desenvolvimento web e
-                            ferramentas de análise como <strong>Power BI</strong>. Minha bagagem inclui a docência em tecnologia no SENAC SP, o que consolidou
-                            minhas habilidades de liderança e comunicação, facilitando a interação entre equipes multidisciplinares sob metodologias ágeis (Scrum/Kanban).
-                        </p>
-
-                        <p><strong>Principais resultados:</strong></p>
-
-                        - Como Cientista de Dados, liderei o desenvolvimento e a implantação do sistema de avaliação para o primeiro curso de Medicina do Mackenzie em São Paulo. Por meio de soluções de Business Intelligence (BI), estruturei indicadores de desempenho acadêmico e metodologias ativas, transformando dados em inteligência estratégica para a coordenação e estabelecendo um modelo de gestão baseada em dados na unidade Alphaville.<br><br>
-                        - No SENAC SP, ministrei aulas de Java com foco em Programação Orientada a Objetos (POO) e boas práticas. Adaptei conteúdos a diferentes níveis de conhecimento, acompanhei o progresso dos alunos e promovi um ambiente inclusivo e motivador de aprendizagem.<br><br>
-                        - Atuei como professor voluntário de Desenvolvimento Web na ESF, ministrando aulas e colaborando na gestão e adaptação de conteúdos didáticos, promovendo um ensino acessível e alinhado aos objetivos pedagógicos e ao perfil das turmas.<br><br>
-                        - Na Japan Society, automatizei o atendimento via WhatsApp com integração de respostas automáticas e desenvolvi planilhas em Excel para gestão de dados e análise de indicadores de performance, otimizando o suporte ao cliente e a tomada de decisões.<br><br>
-
-                        <p>
-                            Busco oportunidades em <strong>Gestão de Projetos (PMO), Análise de Dados ou Desenvolvimento Web</strong>, onde possa aplicar minha visão analítica para liderar iniciativas de alto impacto, otimizar processos e garantir entregas eficientes baseadas em evidências.
+                            Busco oportunidades como <strong>Analista, Assistente, Auxiliar, Técnico ou Administrador</strong> nas áreas de <strong>Análise de Dados, Business Intelligence, Gestão de Projetos (PMO), Administrativa e Desenvolvimento WEB</strong>, onde possa aplicar minha visão analítica para liderar iniciativas de alto impacto, otimizar processos e garantir entregas eficientes baseadas em evidências.
                         </p>
                     </section>
-                    <br>
+
+                    <section>
+                        <h3>💼 Experiência Profissional</h3>
+
+                        <div class="experience-block">
+                            <b>Assistente de Gestão II (Pleno) | Gestão Administrativa e Projetos 💡</b><br>
+                            <strong>Universidade Presbiteriana Mackenzie</strong> · Tempo Integral<br>
+                            10/2026 – Atual<br>
+                            <ul class="timeline">
+                                <li><span>Liderei a equipe administrativa em processos, rotinas de assistente administrativo e atividades institucionais.</span></li>
+                                <li><span>Atuação junto à Direção do Centro Acadêmico no acompanhamento de projetos, indicadores e demandas estratégicas.</span></li>
+                                <li><span>Apoio à tomada de decisão como analista administrativo, com dados gerenciais.</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="experience-block">
+                            <b>Técnico de Laboratório de Simulação II (Pleno) | Cientista de Dados 📊</b><br>
+                            <strong>Universidade Presbiteriana Mackenzie</strong> · Tempo Integral<br>
+                            05/2026 – 10/2026<br>
+                            <ul class="timeline">
+                                <li><span>Análises de dados como Analista de Dados para apoiar a gestão acadêmica e a tomada de decisão.</span></li>
+                                <li><span>Administração de bases de dados: tratamento e modelagem para geração de informações e insights estratégicos.</span></li>
+                                <li><span>Atuação técnica em projetos de melhoria contínua, com foco em indicadores e inteligência de dados.</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="experience-block">
+                            <b>Técnico de Laboratório II (Pleno) | Analista de Dados 📈</b><br>
+                            <strong>Universidade Presbiteriana Mackenzie</strong> · Tempo Integral<br>
+                            01/2026 – 05/2026<br>
+                            <ul class="timeline">
+                                <li><span>Analista de Dados: dashboards e indicadores para acompanhamento acadêmico e institucional.</span></li>
+                                <li><span>Suporte como auxiliar técnico e administrativo na coleta, tratamento e organização de dados para geração de relatórios gerenciais e suporte às coordenações.</span></li>
+                                <li><span>Administração de planilhas, automações e controles que ampliaram a eficiência dos processos administrativos.</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="experience-block">
+                            <b>Docente em Tecnologia da Informação 💻</b><br>
+                            <strong>SENAC Lapa Tito - SENAC SP</strong> · Temporário<br>
+                            05/2025 – 07/2025<br>
+                            <ul class="timeline">
+                                <li><span>Ministrei aulas práticas e teóricas de Java, com foco em Programação Orientada a Objetos (POO) e boas práticas.</span></li>
+                                <li><span>Avaliei o desempenho dos alunos com foco na aprendizagem ativa no desenvolvimento.</span></li>
+                                <li><span>Atuei de forma proativa e colaborativa na resolução de desafios e no suporte ao desenvolvimento dos alunos.</span></li>
+                            </ul>
+                        </div>
+                    </section>
+
+                    <section>
+                        <h3>🤝 Trabalho Voluntário</h3>
+
+                        <div class="experience-block">
+                            <b><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/certificado_voluntariado_esf_minoru_yamanaka.pdf">Docente de Informática para Internet em Desenvolvimento Web 💡</a></b><br>
+                            <a href="https://educacaosemfronteiras.org.br/">Educação Sem Fronteiras - ESF</a> · Voluntário<br>
+                            04/2025<br>
+                            <ul class="timeline">
+                                <li><span>Ministrar aulas sobre diversas tecnologias, incluindo gestão de projetos, programação e outras tecnologias.</span></li>
+                                <li><span>Adaptar o conteúdo das aulas para atender a diferentes níveis de conhecimento dos alunos e desenvolver metodologias de ensino acessíveis e dinâmicas.</span></li>
+                                <li><span>Criar um ambiente de aprendizagem acolhedor e inclusivo, respeitando a diversidade cultural.</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="experience-block">
+                            <b><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/certificados_TDCSP_24.pdf">Assistente de Hub de Carreiras 💡</a></b><br>
+                            <a href="https://thedevconf.com/pt">The Developer's Conference - TDC SP</a> · Voluntário<br>
+                            09/2024<br>
+                            <ul class="timeline">
+                                <li><span>Assistente no Hub de Carreiras durante o evento de tecnologia, auxiliando coordenadores, palestrantes e congressistas.</span></li>
+                                <li><span>Acompanhamento das atividades da sala, garantindo a organização e o cumprimento da programação.</span></li>
+                            </ul>
+                        </div>
+                    </section>
 
                     <section>
                         <h3>🎓 Formação Acadêmica</h3>
-                        - <a href=" ">Pós-Graduação Lato Sensu em Inteligência Artificial e Data Science · Universidade Presbiteriana Mackenzie, 2026 – 2027.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/declaracao_CURSANDO_SENAC_2025.pdf">Técnico em Informática para Internet · SENAC Lapa Tito, 2024 – 2026.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/ADS_UNICID_2024.pdf">Análise e Desenvolvimento de Sistemas · UNICID Universidade Cidade de São Paulo, 2022 – 2024.</a><br>
-
-                        <h4>Formação Complementar 🚀</h4>
-                        - <a href=" ">FIAP - Nano Courses - Dez/2025 a Set/2026 - 2.240 horas.</a><br>
-                        - <a href=" ">Desenvolvimento de Aplicações com IA Generativa utilizando Google Antigravity (SENAI Ary Torres) - Mai/26 a Jun de 2026 - 40 horas.</a><br>
-                        - <a href=" ">Desenvolvedor Mobile (SENAC Lapa Tito) - Jul/24 a Set de 2025 - 500 horas.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Senac_Backend_2025.pdf">Desenvolvedor Back-End (SENAC Lapa Tito) - Jul/24 a Set de 2025 - 500 horas.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Senac_Frontend_2025.pdf">Desenvolvedor Front-End (SENAC Lapa Tito) - Jul/24 a Jun de 2025 - 264 horas.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Banco_de_Dados_para_Data_Science_Senai_2024.pdf">Banco de Dados para Data Science (SENAI Nadir Dias de Figueiredo) - Ago a Set de 2024 - 40 horas.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Microsoft_Office_Excel_SENAI_2024.pdf">Office Excel (SENAI Nadir Dias de Figueiredo) - Ago de 2024 - 20 horas.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Implementacao_em_Big_Data_Senai_2024.pdf">Implementação em Big Data (SENAI Roberto Simonsen) - Jul a Ago de 2024 - 40 horas.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Programacao_em_Python_para_Data_Science_Senai_2024.pdf">Programação em Python para Data Science (SENAI Ary Torres) - Jul a Ago de 2024 - 60 horas.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Power_BI_Senai_2024.pdf">POWER BI (SENAI Orlando Laviero Ferraiuolo) - Jun de 2024 - 20 horas.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Python_programacao_2024.pdf">Programação em Python (SENAI Roberto Simonsen) - Jan a Abr de 2024 - 80 horas.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Web_design_2024.pdf">Web Design, Front-End (SENAI josé Ephim Mindlin) - Jan a Abr de 2024 - 180 horas.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Programacao_Oracle_Java_Foundations.pdf">Oracle, Java Foundations (SENAI Mariano Ferraz) - Nov a Dez de 2023 - 120 horas.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Desenvolvedor_de_aplicacoes_para_Android.pdf">Desenvolvedor de Aplicações para Android (SENAI Mariano Ferraz) - Out a Dez de 2023 - 40 horas.</a><br>
+                        <ul>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_faap/FAAP%20declaracao%20de%20matricula.pdf">Pós-Graduação Lato Sensu em Gestão de Projetos: Qualidade e Produtividade · Faculdade Armando Alvares Penteado (FAAP) – 360h (previsão: 10/2027) [Declaração de Matrícula]</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_mackenzie/Mackenzie%20declaracao%20de%20matricula.pdf">Pós-Graduação Lato Sensu em Inteligência Artificial e Data Science para Líderes · Universidade Presbiteriana Mackenzie (UPM) – 360h (previsão: 04/2027) [Declaração de Matrícula]</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Senac%20Tecnico%20de%20Informatica%20para%20Interne.pdf">Técnico em Informática para Internet · Senac São Paulo (SENAC) – 1000h (02/2026) [Diploma]</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/ADS_UNICID_2024.pdf">Graduação em Análise e Desenvolvimento de Sistemas · Universidade Cidade de São Paulo (UNICID) – 2182h (06/2024) [Diploma]</a></span></li>
+                        </ul>
                     </section>
-                    <br>
 
                     <section>
-                        <h3>🏆 Certificados Destacados</h3>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_faap/Gestao_de_Crise.pdf">Gestão de Crise (FAAP) Set/26 - 04 horas.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_faap/Inteligencia_Artificial.pdf">Inteligência Artificial (FAAP) Set/26 - 09 horas.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/METODOLOGIAS_ATIVAS_Fgv.pdf">Metodologias Ativas (FGV) - Jan de 2026 - 1 hora.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/ASSISTENTES_DE_PESQUISA_COM_GPTS_PERSONALIZADOS_NO_CHATGPT_E_NOTEBOOKLM.pdf">Criação de assistentes de pesquisa com GPTs personalizados no ChatGPT e NotebookLM (Mackenzie) - Jan de 2026 - 4 horas.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/PUCRS_Design_Centrado_no_Usuario.pdf">Design Centrado no Usuário (PUCRS) - Jul de 2024 - 10 horas.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/PUCRS_Compliance_e_Protecao_de_Dados_2024.pdf">Compliance e Proteção de Dados (PUCRS) - Jul de 2024 - 10 horas.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Certificado%20_solucoes_ageis_0724.pdf">Soluções Ágeis (SEBRAE) - Jul de 2024 - 24 horas.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Sebrae_RH.pdf">Gestão de Recursos Humanos (SEBRAE) - Jul de 2024 - 15 horas.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Fgv_introducao_a_ciencia_de_dados.pdf">Introdução à Ciência de Dados (FGV) - Jul de 2024 - 60 horas.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/JavaFoundationscertificadoDeConclusao.jpg">Java Foundations · Dez de 2023 - 120 horas.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/ANALISE_POWER_BI_INICIANTE.pdf">Power BI (Fundação Bradesco) - Mai de 2023 - 5 horas.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Google_Marketing_Digital_certificate.jpg">Google Fundamentos do Marketing Digital (Google) - Abr de 2023 - 40 horas.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Projetos_de_sistemas_de_ti.pdf">Projetos de Sistemas de TI (Fundação Bradesco) - Mar de 2023 - 15 horas.</a><br>
-                        - <a href="https://www.devmedia.com.br/certificado/tecnologia/java/minoru-2">Java · Devmedia, Set/22.</a><br>
-                        - <a href="https://www.devmedia.com.br/certificado/tecnologia/programacao/minoru-2">Programação - Devmedia, jun/22.</a><br>
-                        - <a href="https://www.devmedia.com.br/certificado/tecnologia/css/minoru-2">CSS - Devmedia, jun/22.</a><br>
-                        - <a href="https://www.devmedia.com.br/certificado/tecnologia/html/minoru-2">HTML - Devmedia, jun/22.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_einstein/Declaracao_Acessibilidade_e_Equidade_na_Educacao_com_IA.pdf">Acessibilidade e Equidade na Educação com IA - Ensino Einstein (09/2026)</a><br>
+                        <h3>🛠️ Competências Técnicas | Informática</h3>
+                        <ul>
+                            <li><span>Rotinas administrativas, Metodologias Ágeis (Scrum/Kanban) e Pacote Office intermediário.</span></li>
+                            <li><span>HTML, CSS e JavaScript, Desenvolvimento WEB e Google Antigravity.</span></li>
+                            <li><span>Java, Python, SQL, MySQL, Power BI, Análise de Dados e Administrador de Dados e Sistemas (banco de dados).</span></li>
+                            <li><span>VS Code, Git e Changelog, Prototipação (Figma), Canvas e Photoshop.</span></li>
+                        </ul>
                     </section>
-                    <br>
 
                     <section>
-                        <h3>⚡ FIAP - Nano Courses - Dez/2025 a Set/2026 - 2.240 horas</h3>
+                        <h3>🌐 Idiomas</h3>
+                        <ul>
+                            <li><span>Inglês básico.</span></li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h3>⚡ FIAP - Nano Courses · 2.240h (12/2025 a 10/2026)</h3>
+                        <p>
+                            Trilha completa de capacitação tecnológica e de negócios cursada integralmente na FIAP, estruturada nas seguintes áreas:
+                        </p>
 
                         <div class="skills-group">
                             <h4>Business 📊</h4>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Business_Intelligence_(BI).pdf">Business Intelligence (BI) - 40 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Customer_Experience_Management.pdf">Customer Experience Management - 40 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Gestao_Financeira_de_Empresas.pdf">Gestão Financeira de Empresas - 20 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Jovens_Lideres.pdf">Jovens Líderes - 40 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Leadership_Communication.pdf">Leadership Communication - 40 horas</a><br>
+                            <ul class="skills-grid">
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Business_Intelligence_(BI).pdf">Business Intelligence (BI) - 40h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Customer_Experience_Management.pdf">Customer Experience Management - 40h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Gestao_Financeira_de_Empresas.pdf">Gestão Financeira de Empresas - 20h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Jovens_Lideres.pdf">Jovens Líderes - 40h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Leadership_Communication.pdf">Leadership Communication - 40h</a></span></li>
+                            </ul>
                         </div>
 
                         <div class="skills-group">
                             <h4>Cloud ☁️</h4>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Cloud_Fundamentals_Administration_and_Solution_Architect.pdf">Cloud Fundamentals, Administration and Solution Architect - 80 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/DevOps_%26_Agile_Culture.pdf">DevOps & Agile Culture - 60 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Gestao_de_Infraestrutura_de_TI.pdf">Gestão de Infraestrutura de TI - 20 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Linux_Fundamentos.pdf">Linux Fundamentos - 40 horas</a><br>
+                            <ul class="skills-grid">
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Cloud_Fundamentals_Administration_and_Solution_Architect.pdf">Cloud Fundamentals, Administration and Solution Architect - 80h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/DevOps_%26_Agile_Culture.pdf">DevOps &amp; Agile Culture - 60h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Gestao_de_Infraestrutura_de_TI.pdf">Gestão de Infraestrutura de TI - 20h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Linux_Fundamentos.pdf">Linux Fundamentos - 40h</a></span></li>
+                            </ul>
                         </div>
 
                         <div class="skills-group">
                             <h4>Data Science 🤖</h4>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Agentes_Autonomos_(Agentic_AI).pdf">Agentes Autônomos (Agentic AI) - 40 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Big_Data_%26_Analytics.pdf">Big Data & Analytics - 60 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Inteligencia_artificial_e_Computacional.pdf">Inteligência Artificial e Computacional - 80 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Inteligencia_Artificial_Responsavel.pdf">Inteligência Artificial Responsável - 80 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Prompt_Engineering.pdf">Prompt Engineering - 80 horas</a><br>
+                            <ul class="skills-grid">
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Agentes_Autonomos_(Agentic_AI).pdf">Agentes Autônomos (Agentic AI) - 40h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Big_Data_%26_Analytics.pdf">Big Data &amp; Analytics - 60h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Inteligencia_artificial_e_Computacional.pdf">Inteligência Artificial e Computacional - 80h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Inteligencia_Artificial_Responsavel.pdf">Inteligência Artificial Responsável - 80h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Prompt_Engineering.pdf">Prompt Engineering - 80h</a></span></li>
+                            </ul>
                         </div>
 
                         <div class="skills-group">
                             <h4>Design 🎨</h4>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Design_Grafico.pdf">Design Gráfico - 140 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Design_Thinking.pdf">Design Thinking - 40 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Design_Thinking_Process.pdf">Design Thinking - Process - 40 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Game_Design.pdf">Game Design - 160 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Generative_AI_for_Design.pdf">Generative AI for Design - 60 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/User_Experience.pdf">User Experience - 60 horas</a><br>
+                            <ul class="skills-grid">
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Design_Grafico.pdf">Design Gráfico - 140h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Design_Thinking.pdf">Design Thinking - 40h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Design_Thinking_Process.pdf">Design Thinking - Process - 40h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Game_Design.pdf">Game Design - 160h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Generative_AI_for_Design.pdf">Generative AI for Design - 60h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/User_Experience.pdf">User Experience - 60h</a></span></li>
+                            </ul>
                         </div>
 
                         <div class="skills-group">
                             <h4>Development 💻</h4>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Android.pdf">Android - 80 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Engenharia_de_Software.pdf">Engenharia de Software - 100 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Generative_AI_for_Coding.pdf">Generative AI for Coding - 80 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Java_Development.pdf">Java Development - 60 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Java_Fundamentos.pdf">Java Fundamentos - 60 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Learn_to_Program.pdf">Learn to Program - 60 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Python.pdf">Python - 80 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Python_Development.pdf">Python Development - 80 horas</a><br>
+                            <ul class="skills-grid">
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Android.pdf">Android - 80h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Engenharia_de_Software.pdf">Engenharia de Software - 100h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Generative_AI_for_Coding.pdf">Generative AI for Coding - 80h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Java_Development.pdf">Java Development - 60h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Java_Fundamentos.pdf">Java Fundamentos - 60h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Learn_to_Program.pdf">Learn to Program - 60h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Python.pdf">Python - 80h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Python_Development.pdf">Python Development - 80h</a></span></li>
+                            </ul>
                         </div>
 
                         <div class="skills-group">
                             <h4>Innovation 🚀</h4>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Blockchain.pdf">Blockchain - 40 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Blockchain_Advanced.pdf">Blockchain Advanced - 40 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Chatbots.pdf">Chatbots - 60 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Solucoes_Tecnologicas_Emergentes.pdf">Soluções Tecnológicas Emergentes - 40 horas</a><br>
+                            <ul class="skills-grid">
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Blockchain.pdf">Blockchain - 40h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Blockchain_Advanced.pdf">Blockchain Advanced - 40h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Chatbots.pdf">Chatbots - 60h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Solucoes_Tecnologicas_Emergentes.pdf">Soluções Tecnológicas Emergentes - 40h</a></span></li>
+                            </ul>
                         </div>
 
                         <div class="skills-group">
                             <h4>Marketing 📱</h4>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Marketing_em_Plataformas_de_Social_Media.pdf">Marketing em Plataformas de Social Media - 60 horas</a><br>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Mobile_Marketing.pdf">Mobile Marketing - 60 horas</a><br>
+                            <ul class="skills-grid">
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Marketing_em_Plataformas_de_Social_Media.pdf">Marketing em Plataformas de Social Media - 60h</a></span></li>
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Mobile_Marketing.pdf">Mobile Marketing - 60h</a></span></li>
+                            </ul>
                         </div>
 
                         <div class="skills-group">
                             <h4>Security 🛡️</h4>
-                            - <a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Cybersecurity.pdf">Cybersecurity - 120 horas</a><br>
+                            <ul class="skills-grid">
+                                <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_fiap/Cybersecurity.pdf">Cybersecurity - 120h</a></span></li>
+                            </ul>
                         </div>
                     </section>
-                    <br>
+
+                    <section>
+                        <h3>🏆 Outras Certificações e Extensões</h3>
+                        <ul>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_faap/Gestao_de_Crise.pdf">Gestão de Crise (FAAP) - 4h (09/2026)</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_faap/Inteligencia_Artificial.pdf">Inteligência Artificial (FAAP) - 9h (09/2026)</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados_einstein/Declaracao_Acessibilidade_e_Equidade_na_Educacao_com_IA.pdf">Acessibilidade e Equidade na Educação com IA (Ensino Einstein) - 1h (09/2026)</a></span></li>
+                            <li><span>Desenvolvimento de Aplicações com IA Generativa e Google Antigravity (SENAI Ary Torres) - 40h (05/2026 a 06/2026)</span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/METODOLOGIAS_ATIVAS_Fgv.pdf">Metodologias Ativas (FGV) - 1h (01/2026)</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/ASSISTENTES_DE_PESQUISA_COM_GPTS_PERSONALIZADOS_NO_CHATGPT_E_NOTEBOOKLM.pdf">Criação de assistentes personalizados no ChatGPT e Notebook LM (Mackenzie) - 4h (01/2026)</a></span></li>
+                            <li><span>Desenvolvedor Mobile (SENAC Lapa Tito) - 500h (09/2025)</span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Senac_Backend_2025.pdf">Desenvolvedor Back-End (SENAC Lapa Tito) - 500h (09/2025)</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Senac_Frontend_2025.pdf">Desenvolvedor Front-End (SENAC Lapa Tito) - 264h (06/2025)</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Banco_de_Dados_para_Data_Science_Senai_2024.pdf">Banco de Dados para Data Science (SENAI Nadir Dias de Figueiredo) - 40h (09/2024)</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Microsoft_Office_Excel_SENAI_2024.pdf">Microsoft Office Excel (SENAI Nadir Dias de Figueiredo) - 20h (08/2024)</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Implementacao_em_Big_Data_Senai_2024.pdf">Implementação em Big Data (SENAI Roberto Simonsen) - 40h (08/2024)</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Programacao_em_Python_para_Data_Science_Senai_2024.pdf">Programação em Python para Data Science (SENAI Ary Torres) - 60h (08/2024)</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/PUCRS_Design_Centrado_no_Usuario.pdf">Design Centrado no Usuário (PUCRS) - 10h (07/2024)</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/PUCRS_Compliance_e_Protecao_de_Dados_2024.pdf">Compliance e Proteção de Dados (PUCRS) - 10h (07/2024)</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Certificado%20_solucoes_ageis_0724.pdf">Soluções Ágeis (SEBRAE) - 24h (07/2024)</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Sebrae_RH.pdf">Gestão de Recursos Humanos (SEBRAE) - 15h (07/2024)</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Fgv_introducao_a_ciencia_de_dados.pdf">Introdução à Ciência de Dados (FGV) - 60h (07/2024)</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Power_BI_Senai_2024.pdf">Power BI (SENAI Orlando Laviero Ferraiuolo) - 20h (06/2024)</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Python_programacao_2024.pdf">Programação em Python (SENAI José Ephim Mindlin) - 120h (04/2024)</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Web_design_2024.pdf">Web Design, Front End (SENAI Roberto Simonsen) - 180h (04/2024)</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Programacao_Oracle_Java_Foundations.pdf">Programação Oracle, Java Foundations (SENAI Mariano Ferraz) - 120h (12/2023)</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Desenvolvedor_de_aplicacoes_para_Android.pdf">Desenvolvedor de Aplicações para Android (SENAI Mariano Ferraz) - 40h (12/2023)</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Java_Foundations_certificado.jpg">Java Foundations - 120h (12/2023)</a></span></li>
+                            <li><span>Gestão de Tecnologia da Informação (Universidade Cidade de São Paulo) - 60h (07/2023)</span></li>
+                            <li><span>Governança Corporativa (Universidade Cidade de São Paulo) - 60h (07/2023)</span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/ANALISE_POWER_BI_INICIANTE.pdf">Microsoft Power BI (Fundação Bradesco) - 5h (05/2023)</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Google_Marketing_Digital_certificate.jpg">Google Fundamentos do Marketing Digital (Google) - 40h (04/2023)</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/Projetos_de_sistemas_de_ti.pdf">Projetos de Sistemas de TI (Fundação Bradesco) - 15h (03/2023)</a></span></li>
+                            <li><span>Inglês Instrumental (Universidade Cidade de São Paulo) - 80h (12/2022)</span></li>
+                            <li><span>Java, Programação, HTML e CSS (Devmedia) - 104h (09/2022) · [ <a href="https://www.devmedia.com.br/certificado/tecnologia/java/minoru-2">Java</a> ] [ <a href="https://www.devmedia.com.br/certificado/tecnologia/programacao/minoru-2">Programação</a> ] [ <a href="https://www.devmedia.com.br/certificado/tecnologia/html/minoru-2">HTML</a> ] [ <a href="https://www.devmedia.com.br/certificado/tecnologia/css/minoru-2">CSS</a> ]</span></li>
+                        </ul>
+                    </section>
 
                     <section>
                         <h3>💡 Projetos Pessoais</h3>
                         <p>
                             Contribuições em projetos de desenvolvimento web, mobile e prototipação no GitHub.
                         </p>
-                        - <a href="https://github.com/minoru-yamanaka/projeto_site_cv_faculdade.github.io?tab=readme-ov-file">Projeto acadêmico, portifólio colaborativo de currículos.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/CalculadoraDeInvestimentoProfCidi">Projeto Calculadora de investimento de valor futuro.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/Mensagem-do-baralho-cigano">Aplicação Android oráculo que exibe previsões do Baralho Cigano.</a><br>
-                        - <a href="https://github.com/minoru-yamanaka/cv">Meu currículo, site hospedado no GitHub.</a><br>
-                    </section>
-                    <br>
-
-                    <section>
-                        <h3>🛠️ Habilidades e Competências</h3>
-
-                        <div class="skills-group">
-                            <h4>Hard skills 💻</h4>
-                            - Java, em aplicações mobile, desenvolvidas em Android Studio.<br>
-                            - HTML, CSS e JavaScript, em desenvolvimento WEB com responsividade.<br>
-                            - SQL, análise de dados.<br>
-                            - Metodologias Ágeis.<br>
-                        </div>
-
-                        <div class="skills-group">
-                            <h4>Ferramentas 🧰</h4>
-                            - Git e Changelog.<br>
-                            - Prototipação (Figma), Canvas e Photoshop.<br>
-                            - Suíte Office, Power BI e MySQL.<br>
-                            - VS Code, Eclipse e Android Studio.<br>
-                        </div>
-
-                        <div class="skills-group">
-                            <h4>Soft skills ⭐</h4>
-                            - Sou proativo, colaborativo e criativo.<br>
-                            - Tenho empatia, boa comunicação e sou alegre.<br>
-                            - Sou flexível, dinâmico e compreensível.<br>
-                        </div>
-                    </section>
-                    <br>
-
-                    <section>
-                        <h3>🌐 Interesses</h3>
-                        - Desenvolvimento Front-End.<br>
-                        - Desenvolvimento Mobile.<br>
-                        - Web Design.<br>
-                        - Prototipação de Interfaces Dinâmicas.<br>
-                        - Java (Desenvolvimento Mobile).<br>
-                        - Dashboard Power BI e Data storytelling.<br>
-                    </section>
-                    <br>
-
-                    <section>
-                        <h3>💼 Experiência</h3>
-
-                        <div class="experience-block">
-                            <b><a href="#">Cientista de Dados | Curso de Medicina – Mackenzie 💡</a></b><br>
-                            <a href="#">INSTITUTO PRESBITERIANO MACKENZIE - São Paulo, SP</a> · Período integral<br>
-                            jan de 2026 – atual.<br>
-                            <br>
-                            - Atuação estratégica na coordenação de atividades do curso de Medicina, focada na aplicação de inteligência de dados para suporte à gestão acadêmica;<br>
-                            - Business Intelligence (BI): Desenvolvimento e manutenção de dashboards de indicadores (NPS) para a coordenação do Curso de Medicina;<br>
-                            - Análise de Dados: Transformação de dados brutos em insights acionáveis utilizando Power BI, DAX e Python;<br>
-                            - Automação e Gestão: Estruturação de planilhas e fluxos de trabalho para otimizar a coordenação de atividades e a coleta de feedbacks institucionais;<br>
-                            - Suporte à Coordenação: Colaboração direta em projetos de inteligência voltados à melhoria contínua da experiência acadêmica no campus Alphaville (CCBS).<br>
-                        </div>
-                        <br><br>
-
-                        <div class="experience-block">
-                            <b><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/certificado_voluntariado_esf_minoru_yamanaka.pdf">Professor de TI em Desenvolvimento Web 💡</a></b><br>
-                            <a href="https://educacaosemfronteiras.org.br/">Educação Sem Fronteiras - ESF SP 2025</a> · Voluntário<br>
-                            fev de 2025 - jan de 2026.<br>
-                            <br>
-                            - Ministrar aulas sobre diversas tecnologias, incluindo gestão de projetos, programação e outras tecnologias;<br>
-                            - Adaptar o conteúdo das aulas para atender a diferentes níveis de conhecimento dos alunos;<br>
-                            - Desenvolver metodologias de ensino acessíveis e dinâmicas;<br>
-                            - Acompanhar o progresso dos alunos e fornecer suporte técnico e motivacional;<br>
-                            - Criar um ambiente de aprendizagem acolhedor e inclusivo, respeitando a diversidade cultural.<br>
-                        </div>
-                        <br><br>
-
-                        <div class="experience-block">
-                            <b><a href="https://github.com/minoru-yamanaka/cv/blob/main/certificados/certificados_TDCSP_24.pdf">Assistente de Hub de Carreiras 💡</a></b><br>
-                            <a href="https://thedevconf.com/pt">The Developer's Conference - TDC SP 2024</a> · Voluntário<br>
-                            set de 2024.<br>
-                            <br>
-                            - Assistente de Hub de Carreiras;<br>
-                            - Acompanhar as atividades da sala, dando suporte aos coordenadores e palestrantes;<br>
-                            - Recepção e conferência de crachás dos congressistas na porta da sala;<br>
-                            - Auxiliar congressistas com os horários das palestras e sinalização de salas;<br>
-                            - Auxiliar os coordenadores e palestrantes sinalizando o tempo de palestra.<br>
-                        </div>
-                        <br><br>
-                        <!--
-                        <div class="experience-block">
-                            <b>Analista de E-commerce 🛒</b><br>
-                            <a href="https://www.japansociety.com.br/">Japan Society</a> · Trainee<br>
-                            dez de 2020 - ago de 2021.<br>
-                            <br>
-                            - Emissão e acompanhamento de NF de produtos vendidos via E-Commerce;<br>
-                            - Apoio no planejamento e controle do relatório de vendas do E-Commerce;<br>
-                            - Elaboração e revisão do fluxo de compras do E-Commerce;<br>
-                            - Cadastro de produtos e clientes na plataforma digital de vendas;<br>
-                            - Apoio da criação das políticas de atendimento ao cliente;<br>
-                            - Apoio no projeto de automatização do processo de vendas online via WhatsApp.<br>
-                        </div>
-                        <br><br>
-
-                        <div class="experience-block">
-                            <b>Gerente de Loja 🍊</b><br>
-                            <a href="">Hortifruti Célia Yukie</a> · Gerente<br>
-                            jan de 2019 - dez de 2020.<br>
-                            <br>
-                            - Fiscalizar a abertura e fechamento do fluxo de caixa;<br>
-                            - Gerir a planilha de estoque e acompanhar o abastecimento da loja;<br>
-                            - Participação na contratação e gestão da equipe.<br>
-                            - Microempreendedor: Expert em gestão financeira, contratação e liderança de equipe.<br>
-                            - Analista E-Commerce: Proficiente em emissão de NF, planejamento e controle de vendas, automação de vendas online.<br>
-                        </div>
-                        <br><br>
-
-                        <div class="experience-block">
-                            <b>Gerente de Lojas 🍹</b><br>
-                            <a href="">Tabacaria Gudang Hookah Lounge</a> · Gerente<br>
-                            fev de 2018 - fev de 2019.<br>
-                            <br>
-                            - Fiscalizar a abertura e fechamento de caixas;<br>
-                            - Gerir a planilha de estoque e acompanhar o abastecimento da loja;<br>
-                            - Participação na contratação e gestão da equipe.<br>
-                        </div>
-                        <br><br>
-
-                        <div class="experience-block">
-                            <b>Vendedor 🍍</b><br>
-                            <a href="">Hortifruti Célia Yukie</a> · Vendedor<br>
-                            jan de 2013 - dez de 2017.<br>
-                            <br>
-                            - Abertura e fechamento de caixa;<br>
-                            - Atendimento a cliente e apresentação de produtos.<br>
-                        </div>
-                        -->
+                        <ul>
+                            <li><span><a href="https://github.com/minoru-yamanaka/projeto_site_cv_faculdade.github.io?tab=readme-ov-file">Projeto acadêmico, portfólio colaborativo de currículos.</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/CalculadoraDeInvestimentoProfCidi">Projeto Calculadora de investimento de valor futuro.</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/Mensagem-do-baralho-cigano">Aplicação Android oráculo que exibe previsões do Baralho Cigano.</a></span></li>
+                            <li><span><a href="https://github.com/minoru-yamanaka/cv">Meu currículo, site hospedado no GitHub.</a></span></li>
+                        </ul>
                     </section>
                 </main>
                 <br>
