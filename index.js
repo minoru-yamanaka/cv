@@ -206,7 +206,7 @@ function initCertificateModal() {
 
         if (currentToken !== loadToken) return;
 
-        const avatarUrl = userData && userData.avatar_url ? userData.avatar_url : './img/perfil2.jpg';
+        const avatarUrl = userData && userData.avatar_url ? userData.avatar_url : 'Dados/07_midia/perfil/perfil_principal.jpg';
         const displayName = userData && userData.name ? userData.name : 'Minoru Yamanaka';
         const login = userData && userData.login ? userData.login : 'minoru-yamanaka';
         const bio =
@@ -279,7 +279,7 @@ function initCertificateModal() {
         viewerPanel.innerHTML = `
             <div class="mini-page">
                 <div class="mini-page-header">
-                    <img class="mini-page-avatar" src="./img/perfil2.jpg" alt="Minoru Yamanaka" />
+                    <img class="mini-page-avatar" src="Dados/07_midia/perfil/perfil_principal.jpg" alt="Minoru Yamanaka" />
                     <div class="mini-page-heading">
                         <h4>Minoru Yamanaka</h4>
                         <p class="mini-page-sub">Analista de Dados, Projetos e Desenvolvedor | BI, KPIs, PMO, Scrum e Low-Code | Pós em Dados e IA (Mackenzie) e Gestão de Projetos (FAAP)</p>
@@ -326,7 +326,7 @@ function initCertificateModal() {
         viewerPanel.innerHTML = `
             <div class="mini-page">
                 <div class="mini-page-header">
-                    <img class="mini-page-avatar" src="./img/perfil2.jpg" alt="Minoru Yamanaka" />
+                    <img class="mini-page-avatar" src="Dados/07_midia/perfil/perfil_principal.jpg" alt="Minoru Yamanaka" />
                     <div class="mini-page-heading">
                         <h4>Currículo Lattes · CNPq</h4>
                         <p class="mini-page-sub">ID Lattes: 9814823967978513 · Minoru Yamanaka</p>
@@ -371,7 +371,7 @@ function initCertificateModal() {
         viewerPanel.innerHTML = `
             <div class="mini-page">
                 <div class="mini-page-header">
-                    <img class="mini-page-avatar" src="./img/perfil2.jpg" alt="Minoru Yamanaka" />
+                    <img class="mini-page-avatar" src="Dados/07_midia/perfil/perfil_principal.jpg" alt="Minoru Yamanaka" />
                     <div class="mini-page-heading">
                         <h4>Contato Direto</h4>
                         <p class="mini-page-sub">Vila Romana, São Paulo – SP · Disponível para oportunidades e projetos</p>
@@ -603,12 +603,12 @@ function initCertificateModal() {
             dlBtn.textContent = `[ Baixar ${fileName} ]`;
             actions.appendChild(dlBtn);
 
-            if (/CV_Minoru_Yamanaka\.docx$/i.test(resolvedUrl)) {
+            if (/(^|\/)cv_minoru_yamanaka\.docx$/i.test(resolvedUrl)) {
                 const pdfBtn = document.createElement('button');
                 pdfBtn.type = 'button';
                 pdfBtn.textContent = '[ Visualizar versão PDF ]';
                 pdfBtn.addEventListener('click', () => {
-                    openModal('CV_Minoru_Yamanaka.pdf', 'CV - PDF');
+                    openModal('Dados/01_curriculos/atual/cv_minoru_yamanaka.pdf', 'CV - PDF');
                 });
                 actions.appendChild(pdfBtn);
             }
@@ -632,7 +632,7 @@ function initCertificateModal() {
         const fileName = cleanPath.split('/').pop() || 'documento';
         const isImage = /\.(jpe?g|png|webp|gif)$/i.test(cleanPath);
         const isDocx = /\.docx$/i.test(cleanPath);
-        const isMainCvPdf = /^CV_Minoru_Yamanaka\.pdf$/i.test(cleanPath);
+        const isMainCvPdf = /(^|\/)cv_minoru_yamanaka\.pdf$/i.test(cleanPath);
 
         if (modalTitle) {
             modalTitle.textContent = `guest@minoruyamanaka.dev: ~/${cleanPath}`;

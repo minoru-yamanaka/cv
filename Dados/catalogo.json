@@ -1,0 +1,1167 @@
+{
+  "versao": "1.0.0",
+  "repositorio": "Dados",
+  "padrao_nomenclatura": "snake_case ASCII minusculo; prefixo AAAA_instituicao_descricao.ext para documentos datados",
+  "total_documentos": 115,
+  "categorias": {
+    "01_curriculos": 7,
+    "02_formacao_academica": 8,
+    "03_certificacoes_fiap": 35,
+    "04_certificacoes_extensoes": 44,
+    "05_cursos_corporativos_mackenzie": 13,
+    "06_voluntariado": 2,
+    "07_midia": 6
+  },
+  "documentos": [
+    {
+      "id": "DOC-001",
+      "categoria": "01_curriculos",
+      "subcategoria": "atual",
+      "arquivo": "cv_minoru_yamanaka.pdf",
+      "caminho": "Dados/01_curriculos/atual/cv_minoru_yamanaka.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 119581,
+      "origem_anterior": "CV_Minoru_Yamanaka.pdf"
+    },
+    {
+      "id": "DOC-002",
+      "categoria": "01_curriculos",
+      "subcategoria": "atual",
+      "arquivo": "cv_minoru_yamanaka.docx",
+      "caminho": "Dados/01_curriculos/atual/cv_minoru_yamanaka.docx",
+      "extensao": "docx",
+      "tamanho_bytes": 2048224,
+      "origem_anterior": "CV_Minoru_Yamanaka.docx"
+    },
+    {
+      "id": "DOC-003",
+      "categoria": "01_curriculos",
+      "subcategoria": "historico",
+      "arquivo": "2024_cv_minoru_yamanaka_canvas.pdf",
+      "caminho": "Dados/01_curriculos/historico/2024_cv_minoru_yamanaka_canvas.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 103859,
+      "origem_anterior": "cv/cv_minoru_08_2024_canvas.pdf"
+    },
+    {
+      "id": "DOC-004",
+      "categoria": "01_curriculos",
+      "subcategoria": "historico",
+      "arquivo": "cv_minoru_yamanaka_ia.docx",
+      "caminho": "Dados/01_curriculos/historico/cv_minoru_yamanaka_ia.docx",
+      "extensao": "docx",
+      "tamanho_bytes": 4533,
+      "origem_anterior": "cv/cv_ia_minoru.docx"
+    },
+    {
+      "id": "DOC-005",
+      "categoria": "01_curriculos",
+      "subcategoria": "historico",
+      "arquivo": "cv_minoru_yamanaka_legado.docx",
+      "caminho": "Dados/01_curriculos/historico/cv_minoru_yamanaka_legado.docx",
+      "extensao": "docx",
+      "tamanho_bytes": 17480,
+      "origem_anterior": "cv/cv_minoru.docx"
+    },
+    {
+      "id": "DOC-006",
+      "categoria": "01_curriculos",
+      "subcategoria": "historico",
+      "arquivo": "cv_minoru_yamanaka_legado.pdf",
+      "caminho": "Dados/01_curriculos/historico/cv_minoru_yamanaka_legado.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 61055,
+      "origem_anterior": "cv/cv_minoru.pdf"
+    },
+    {
+      "id": "DOC-007",
+      "categoria": "01_curriculos",
+      "subcategoria": "historico",
+      "arquivo": "competencias_tags_minoru.txt",
+      "caminho": "Dados/01_curriculos/historico/competencias_tags_minoru.txt",
+      "extensao": "txt",
+      "tamanho_bytes": 6955,
+      "origem_anterior": "cv/Competencias_tags_minoru.txt"
+    },
+    {
+      "id": "DOC-008",
+      "categoria": "02_formacao_academica",
+      "subcategoria": "pos_graduacao",
+      "arquivo": "2026_faap_declaracao_matricula_pos_gestao_projetos.pdf",
+      "caminho": "Dados/02_formacao_academica/pos_graduacao/2026_faap_declaracao_matricula_pos_gestao_projetos.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 43400,
+      "origem_anterior": "certificados_faap/FAAP declaracao de matricula.pdf"
+    },
+    {
+      "id": "DOC-009",
+      "categoria": "02_formacao_academica",
+      "subcategoria": "pos_graduacao",
+      "arquivo": "2026_mackenzie_declaracao_matricula_pos_ia_data_science.pdf",
+      "caminho": "Dados/02_formacao_academica/pos_graduacao/2026_mackenzie_declaracao_matricula_pos_ia_data_science.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 149426,
+      "origem_anterior": "certificados_mackenzie/Mackenzie declaracao de matricula.pdf"
+    },
+    {
+      "id": "DOC-010",
+      "categoria": "02_formacao_academica",
+      "subcategoria": "pos_graduacao",
+      "arquivo": "2026_mackenzie_contrato_pos_ia_data_science.pdf",
+      "caminho": "Dados/02_formacao_academica/pos_graduacao/2026_mackenzie_contrato_pos_ia_data_science.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 39380,
+      "origem_anterior": "certificados_mackenzie/contrato_pos_mackenzie.pdf"
+    },
+    {
+      "id": "DOC-011",
+      "categoria": "02_formacao_academica",
+      "subcategoria": "graduacao",
+      "arquivo": "2024_unicid_diploma_ads.pdf",
+      "caminho": "Dados/02_formacao_academica/graduacao/2024_unicid_diploma_ads.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 862683,
+      "origem_anterior": "certificados/ADS_UNICID_2024.pdf"
+    },
+    {
+      "id": "DOC-012",
+      "categoria": "02_formacao_academica",
+      "subcategoria": "graduacao",
+      "arquivo": "2024_unicid_diploma_ads.xml",
+      "caminho": "Dados/02_formacao_academica/graduacao/2024_unicid_diploma_ads.xml",
+      "extensao": "xml",
+      "tamanho_bytes": 2606142,
+      "origem_anterior": "certificados/ADS_UNICID_2024.xml"
+    },
+    {
+      "id": "DOC-013",
+      "categoria": "02_formacao_academica",
+      "subcategoria": "graduacao",
+      "arquivo": "2024_unicid_historico_grade_ads.pdf",
+      "caminho": "Dados/02_formacao_academica/graduacao/2024_unicid_historico_grade_ads.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 98501,
+      "origem_anterior": "certificados/historico_grade_ads_minoru.pdf"
+    },
+    {
+      "id": "DOC-014",
+      "categoria": "02_formacao_academica",
+      "subcategoria": "tecnico",
+      "arquivo": "2026_senac_diploma_tecnico_informatica_internet.pdf",
+      "caminho": "Dados/02_formacao_academica/tecnico/2026_senac_diploma_tecnico_informatica_internet.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 926817,
+      "origem_anterior": "certificados/Senac Tecnico de Informatica para Internet.pdf"
+    },
+    {
+      "id": "DOC-015",
+      "categoria": "02_formacao_academica",
+      "subcategoria": "tecnico",
+      "arquivo": "2025_senac_declaracao_cursando_tecnico_informatica.pdf",
+      "caminho": "Dados/02_formacao_academica/tecnico/2025_senac_declaracao_cursando_tecnico_informatica.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 613008,
+      "origem_anterior": "certificados/declaracao_CURSANDO_SENAC_2025.pdf"
+    },
+    {
+      "id": "DOC-016",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "business",
+      "arquivo": "2026_fiap_business_intelligence_bi.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/business/2026_fiap_business_intelligence_bi.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 789908,
+      "origem_anterior": "certificados_fiap/Business_Intelligence_(BI).pdf"
+    },
+    {
+      "id": "DOC-017",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "business",
+      "arquivo": "2026_fiap_customer_experience_management.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/business/2026_fiap_customer_experience_management.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 791731,
+      "origem_anterior": "certificados_fiap/Customer_Experience_Management.pdf"
+    },
+    {
+      "id": "DOC-018",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "business",
+      "arquivo": "2026_fiap_gestao_financeira_empresas.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/business/2026_fiap_gestao_financeira_empresas.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 791237,
+      "origem_anterior": "certificados_fiap/Gestao_Financeira_de_Empresas.pdf"
+    },
+    {
+      "id": "DOC-019",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "business",
+      "arquivo": "2026_fiap_jovens_lideres.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/business/2026_fiap_jovens_lideres.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 787106,
+      "origem_anterior": "certificados_fiap/Jovens_Lideres.pdf"
+    },
+    {
+      "id": "DOC-020",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "business",
+      "arquivo": "2026_fiap_leadership_communication.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/business/2026_fiap_leadership_communication.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 790130,
+      "origem_anterior": "certificados_fiap/Leadership_Communication.pdf"
+    },
+    {
+      "id": "DOC-021",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "cloud",
+      "arquivo": "2026_fiap_cloud_fundamentals_administration_solution_architect.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/cloud/2026_fiap_cloud_fundamentals_administration_solution_architect.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 797655,
+      "origem_anterior": "certificados_fiap/Cloud_Fundamentals_Administration_and_Solution_Architect.pdf"
+    },
+    {
+      "id": "DOC-022",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "cloud",
+      "arquivo": "2026_fiap_devops_agile_culture.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/cloud/2026_fiap_devops_agile_culture.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 789634,
+      "origem_anterior": "certificados_fiap/DevOps_&_Agile_Culture.pdf"
+    },
+    {
+      "id": "DOC-023",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "cloud",
+      "arquivo": "2026_fiap_gestao_infraestrutura_ti.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/cloud/2026_fiap_gestao_infraestrutura_ti.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 790750,
+      "origem_anterior": "certificados_fiap/Gestao_de_Infraestrutura_de_TI.pdf"
+    },
+    {
+      "id": "DOC-024",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "cloud",
+      "arquivo": "2026_fiap_linux_fundamentos.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/cloud/2026_fiap_linux_fundamentos.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 788354,
+      "origem_anterior": "certificados_fiap/Linux_Fundamentos.pdf"
+    },
+    {
+      "id": "DOC-025",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "data_science",
+      "arquivo": "2026_fiap_agentes_autonomos_agentic_ai.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/data_science/2026_fiap_agentes_autonomos_agentic_ai.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 791663,
+      "origem_anterior": "certificados_fiap/Agentes_Autonomos_(Agentic_AI).pdf"
+    },
+    {
+      "id": "DOC-026",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "data_science",
+      "arquivo": "2026_fiap_big_data_analytics.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/data_science/2026_fiap_big_data_analytics.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 788586,
+      "origem_anterior": "certificados_fiap/Big_Data_&_Analytics.pdf"
+    },
+    {
+      "id": "DOC-027",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "data_science",
+      "arquivo": "2026_fiap_inteligencia_artificial_computacional.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/data_science/2026_fiap_inteligencia_artificial_computacional.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 792978,
+      "origem_anterior": "certificados_fiap/Inteligencia_artificial_e_Computacional.pdf"
+    },
+    {
+      "id": "DOC-028",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "data_science",
+      "arquivo": "2026_fiap_inteligencia_artificial_responsavel.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/data_science/2026_fiap_inteligencia_artificial_responsavel.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 791728,
+      "origem_anterior": "certificados_fiap/Inteligencia_Artificial_Responsavel.pdf"
+    },
+    {
+      "id": "DOC-029",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "data_science",
+      "arquivo": "2026_fiap_prompt_engineering.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/data_science/2026_fiap_prompt_engineering.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 788478,
+      "origem_anterior": "certificados_fiap/Prompt_Engineering.pdf"
+    },
+    {
+      "id": "DOC-030",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "design",
+      "arquivo": "2026_fiap_design_grafico.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/design/2026_fiap_design_grafico.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 787322,
+      "origem_anterior": "certificados_fiap/Design_Grafico.pdf"
+    },
+    {
+      "id": "DOC-031",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "design",
+      "arquivo": "2026_fiap_design_thinking.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/design/2026_fiap_design_thinking.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 787946,
+      "origem_anterior": "certificados_fiap/Design_Thinking.pdf"
+    },
+    {
+      "id": "DOC-032",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "design",
+      "arquivo": "2026_fiap_design_thinking_process.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/design/2026_fiap_design_thinking_process.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 789559,
+      "origem_anterior": "certificados_fiap/Design_Thinking_Process.pdf"
+    },
+    {
+      "id": "DOC-033",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "design",
+      "arquivo": "2026_fiap_game_design.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/design/2026_fiap_game_design.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 787104,
+      "origem_anterior": "certificados_fiap/Game_Design.pdf"
+    },
+    {
+      "id": "DOC-034",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "design",
+      "arquivo": "2026_fiap_generative_ai_for_design.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/design/2026_fiap_generative_ai_for_design.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 789207,
+      "origem_anterior": "certificados_fiap/Generative_AI_for_Design.pdf"
+    },
+    {
+      "id": "DOC-035",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "design",
+      "arquivo": "2026_fiap_user_experience.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/design/2026_fiap_user_experience.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 788002,
+      "origem_anterior": "certificados_fiap/User_Experience.pdf"
+    },
+    {
+      "id": "DOC-036",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "development",
+      "arquivo": "2026_fiap_android.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/development/2026_fiap_android.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 786010,
+      "origem_anterior": "certificados_fiap/Android.pdf"
+    },
+    {
+      "id": "DOC-037",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "development",
+      "arquivo": "2026_fiap_engenharia_software.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/development/2026_fiap_engenharia_software.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 789879,
+      "origem_anterior": "certificados_fiap/Engenharia_de_Software.pdf"
+    },
+    {
+      "id": "DOC-038",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "development",
+      "arquivo": "2026_fiap_generative_ai_for_coding.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/development/2026_fiap_generative_ai_for_coding.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 789503,
+      "origem_anterior": "certificados_fiap/Generative_AI_for_Coding.pdf"
+    },
+    {
+      "id": "DOC-039",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "development",
+      "arquivo": "2026_fiap_java_development.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/development/2026_fiap_java_development.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 788274,
+      "origem_anterior": "certificados_fiap/Java_Development.pdf"
+    },
+    {
+      "id": "DOC-040",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "development",
+      "arquivo": "2026_fiap_java_fundamentos.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/development/2026_fiap_java_fundamentos.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 788199,
+      "origem_anterior": "certificados_fiap/Java_Fundamentos.pdf"
+    },
+    {
+      "id": "DOC-041",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "development",
+      "arquivo": "2026_fiap_learn_to_program.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/development/2026_fiap_learn_to_program.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 787728,
+      "origem_anterior": "certificados_fiap/Learn_to_Program.pdf"
+    },
+    {
+      "id": "DOC-042",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "development",
+      "arquivo": "2026_fiap_python.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/development/2026_fiap_python.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 785760,
+      "origem_anterior": "certificados_fiap/Python.pdf"
+    },
+    {
+      "id": "DOC-043",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "development",
+      "arquivo": "2026_fiap_python_development.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/development/2026_fiap_python_development.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 788980,
+      "origem_anterior": "certificados_fiap/Python_Development.pdf"
+    },
+    {
+      "id": "DOC-044",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "innovation",
+      "arquivo": "2026_fiap_blockchain.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/innovation/2026_fiap_blockchain.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 785780,
+      "origem_anterior": "certificados_fiap/Blockchain.pdf"
+    },
+    {
+      "id": "DOC-045",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "innovation",
+      "arquivo": "2026_fiap_blockchain_advanced.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/innovation/2026_fiap_blockchain_advanced.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 788591,
+      "origem_anterior": "certificados_fiap/Blockchain_Advanced.pdf"
+    },
+    {
+      "id": "DOC-046",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "innovation",
+      "arquivo": "2026_fiap_chatbots.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/innovation/2026_fiap_chatbots.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 786071,
+      "origem_anterior": "certificados_fiap/Chatbots.pdf"
+    },
+    {
+      "id": "DOC-047",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "innovation",
+      "arquivo": "2026_fiap_solucoes_tecnologicas_emergentes.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/innovation/2026_fiap_solucoes_tecnologicas_emergentes.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 792297,
+      "origem_anterior": "certificados_fiap/Solucoes_Tecnologicas_Emergentes.pdf"
+    },
+    {
+      "id": "DOC-048",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "marketing",
+      "arquivo": "2026_fiap_marketing_plataformas_social_media.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/marketing/2026_fiap_marketing_plataformas_social_media.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 793468,
+      "origem_anterior": "certificados_fiap/Marketing_em_Plataformas_de_Social_Media.pdf"
+    },
+    {
+      "id": "DOC-049",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "marketing",
+      "arquivo": "2026_fiap_mobile_marketing.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/marketing/2026_fiap_mobile_marketing.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 788374,
+      "origem_anterior": "certificados_fiap/Mobile_Marketing.pdf"
+    },
+    {
+      "id": "DOC-050",
+      "categoria": "03_certificacoes_fiap",
+      "subcategoria": "security",
+      "arquivo": "2026_fiap_cybersecurity.pdf",
+      "caminho": "Dados/03_certificacoes_fiap/security/2026_fiap_cybersecurity.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 787116,
+      "origem_anterior": "certificados_fiap/Cybersecurity.pdf"
+    },
+    {
+      "id": "DOC-051",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "faap",
+      "arquivo": "2026_faap_gestao_crise.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/faap/2026_faap_gestao_crise.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 103883,
+      "origem_anterior": "certificados_faap/Gestao_de_Crise.pdf"
+    },
+    {
+      "id": "DOC-052",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "faap",
+      "arquivo": "2026_faap_inteligencia_artificial.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/faap/2026_faap_inteligencia_artificial.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 104369,
+      "origem_anterior": "certificados_faap/Inteligencia_Artificial.pdf"
+    },
+    {
+      "id": "DOC-053",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "einstein",
+      "arquivo": "2026_einstein_acessibilidade_equidade_educacao_ia.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/einstein/2026_einstein_acessibilidade_equidade_educacao_ia.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 53966,
+      "origem_anterior": "certificados_einstein/Declaracao_Acessibilidade_e_Equidade_na_Educacao_com_IA.pdf"
+    },
+    {
+      "id": "DOC-054",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "enap",
+      "arquivo": "2026_enap_avaliadores_artigos_cientificos.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/enap/2026_enap_avaliadores_artigos_cientificos.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 371298,
+      "origem_anterior": "certificados_enap/avaliadores_de_artigos_cientificos_turma_out2026_certificado.pdf"
+    },
+    {
+      "id": "DOC-055",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "enap",
+      "arquivo": "2026_enap_criando_agentes_copilot_studio_microsoft_365.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/enap/2026_enap_criando_agentes_copilot_studio_microsoft_365.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 370958,
+      "origem_anterior": "certificados_enap/criando_agentes_com_copilot_studio_para_microsoft_365_turma_out2026_certificado.pdf"
+    },
+    {
+      "id": "DOC-056",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "enap",
+      "arquivo": "2026_enap_gestao_pessoas.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/enap/2026_enap_gestao_pessoas.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 371101,
+      "origem_anterior": "certificados_enap/gestao_de_pessoas_turma_out2026_certificado.pdf"
+    },
+    {
+      "id": "DOC-057",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "enap",
+      "arquivo": "2026_enap_gestao_projetos.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/enap/2026_enap_gestao_projetos.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 370050,
+      "origem_anterior": "certificados_enap/gestao_de_projetos_turma_out2026_certificado.pdf"
+    },
+    {
+      "id": "DOC-058",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "enap",
+      "arquivo": "2026_enap_gestao_projetos_educacionais.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/enap/2026_enap_gestao_projetos_educacionais.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 370362,
+      "origem_anterior": "certificados_enap/gestao_de_projetos_educacionais_turma_out2026_certificado.pdf"
+    },
+    {
+      "id": "DOC-059",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "enap",
+      "arquivo": "2026_enap_governanca_dados.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/enap/2026_enap_governanca_dados.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 370260,
+      "origem_anterior": "certificados_enap/governanca_de_dados_turma_out2026_certificado.pdf"
+    },
+    {
+      "id": "DOC-060",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "enap",
+      "arquivo": "url_portal_enap.txt",
+      "caminho": "Dados/04_certificacoes_extensoes/enap/url_portal_enap.txt",
+      "extensao": "txt",
+      "tamanho_bytes": 0,
+      "origem_anterior": "certificados_enap/url_portal_enap.txt"
+    },
+    {
+      "id": "DOC-061",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "mackenzie",
+      "arquivo": "2026_mackenzie_assistentes_pesquisa_gpts_notebooklm.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/mackenzie/2026_mackenzie_assistentes_pesquisa_gpts_notebooklm.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 111120,
+      "origem_anterior": "certificados/ASSISTENTES_DE_PESQUISA_COM_GPTS_PERSONALIZADOS_NO_CHATGPT_E_NOTEBOOKLM.pdf"
+    },
+    {
+      "id": "DOC-062",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "mackenzie",
+      "arquivo": "2026_mackenzie_arte_criacao_prompt.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/mackenzie/2026_mackenzie_arte_criacao_prompt.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 438949,
+      "origem_anterior": "certificados_mackenzie/a arte de criação de prompt.pdf"
+    },
+    {
+      "id": "DOC-063",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "mackenzie",
+      "arquivo": "2026_mackenzie_blueprint_educacional.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/mackenzie/2026_mackenzie_blueprint_educacional.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 368085,
+      "origem_anterior": "certificados_mackenzie/Blueprint educacional.pdf"
+    },
+    {
+      "id": "DOC-064",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "mackenzie",
+      "arquivo": "2026_mackenzie_empowerment.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/mackenzie/2026_mackenzie_empowerment.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 438909,
+      "origem_anterior": "certificados_mackenzie/Curso de Empowerment.pdf"
+    },
+    {
+      "id": "DOC-065",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "mackenzie",
+      "arquivo": "2026_mackenzie_feedback.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/mackenzie/2026_mackenzie_feedback.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 438903,
+      "origem_anterior": "certificados_mackenzie/Curso de Feedback.pdf"
+    },
+    {
+      "id": "DOC-066",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "mackenzie",
+      "arquivo": "2026_mackenzie_okrs_objetivos_metas.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/mackenzie/2026_mackenzie_okrs_objetivos_metas.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 438914,
+      "origem_anterior": "certificados_mackenzie/Curso de OKRs objetivos e metas.pdf"
+    },
+    {
+      "id": "DOC-067",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "mackenzie",
+      "arquivo": "2026_mackenzie_data_analytics.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/mackenzie/2026_mackenzie_data_analytics.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 438904,
+      "origem_anterior": "certificados_mackenzie/Data analytics.pdf"
+    },
+    {
+      "id": "DOC-068",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "mackenzie",
+      "arquivo": "2026_mackenzie_dcns.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/mackenzie/2026_mackenzie_dcns.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 416312,
+      "origem_anterior": "certificados_mackenzie/Dcns.pdf"
+    },
+    {
+      "id": "DOC-069",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "mackenzie",
+      "arquivo": "2026_mackenzie_gerenciamento_processos.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/mackenzie/2026_mackenzie_gerenciamento_processos.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 438928,
+      "origem_anterior": "certificados_mackenzie/gerenciamento de processos.pdf"
+    },
+    {
+      "id": "DOC-070",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "mackenzie",
+      "arquivo": "2026_mackenzie_metodologias_ageis.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/mackenzie/2026_mackenzie_metodologias_ageis.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 438908,
+      "origem_anterior": "certificados_mackenzie/Metodologias ágeis.pdf"
+    },
+    {
+      "id": "DOC-071",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "mackenzie",
+      "arquivo": "2026_mackenzie_power_bi_basico_avancado.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/mackenzie/2026_mackenzie_power_bi_basico_avancado.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 438917,
+      "origem_anterior": "certificados_mackenzie/Power BI do básico ao avançado.pdf"
+    },
+    {
+      "id": "DOC-072",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "senac",
+      "arquivo": "2025_senac_desenvolvedor_backend.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/senac/2025_senac_desenvolvedor_backend.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 641438,
+      "origem_anterior": "certificados/Senac_Backend_2025.pdf"
+    },
+    {
+      "id": "DOC-073",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "senac",
+      "arquivo": "2025_senac_desenvolvedor_frontend.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/senac/2025_senac_desenvolvedor_frontend.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 554549,
+      "origem_anterior": "certificados/Senac_Frontend_2025.pdf"
+    },
+    {
+      "id": "DOC-074",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "senai",
+      "arquivo": "2024_senai_banco_dados_data_science.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/senai/2024_senai_banco_dados_data_science.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 176006,
+      "origem_anterior": "certificados/Banco_de_Dados_para_Data_Science_Senai_2024.pdf"
+    },
+    {
+      "id": "DOC-075",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "senai",
+      "arquivo": "2024_senai_microsoft_office_excel.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/senai/2024_senai_microsoft_office_excel.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 706895,
+      "origem_anterior": "certificados/Microsoft_Office_Excel_SENAI_2024.pdf"
+    },
+    {
+      "id": "DOC-076",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "senai",
+      "arquivo": "2024_senai_implementacao_big_data.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/senai/2024_senai_implementacao_big_data.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 175593,
+      "origem_anterior": "certificados/Implementacao_em_Big_Data_Senai_2024.pdf"
+    },
+    {
+      "id": "DOC-077",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "senai",
+      "arquivo": "2024_senai_python_data_science.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/senai/2024_senai_python_data_science.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 176360,
+      "origem_anterior": "certificados/Programacao_em_Python_para_Data_Science_Senai_2024.pdf"
+    },
+    {
+      "id": "DOC-078",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "senai",
+      "arquivo": "2024_senai_power_bi.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/senai/2024_senai_power_bi.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 938208,
+      "origem_anterior": "certificados/Power_BI_Senai_2024.pdf"
+    },
+    {
+      "id": "DOC-079",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "senai",
+      "arquivo": "2024_senai_programacao_python.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/senai/2024_senai_programacao_python.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 1026641,
+      "origem_anterior": "certificados/Python_programacao_2024.pdf"
+    },
+    {
+      "id": "DOC-080",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "senai",
+      "arquivo": "2024_senai_web_design_frontend.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/senai/2024_senai_web_design_frontend.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 1144756,
+      "origem_anterior": "certificados/Web_design_2024.pdf"
+    },
+    {
+      "id": "DOC-081",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "senai",
+      "arquivo": "2023_senai_oracle_java_foundations.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/senai/2023_senai_oracle_java_foundations.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 1123638,
+      "origem_anterior": "certificados/Programacao_Oracle_Java_Foundations.pdf"
+    },
+    {
+      "id": "DOC-082",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "senai",
+      "arquivo": "2023_senai_desenvolvedor_aplicacoes_android.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/senai/2023_senai_desenvolvedor_aplicacoes_android.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 1246617,
+      "origem_anterior": "certificados/Desenvolvedor_de_aplicacoes_para_Android.pdf"
+    },
+    {
+      "id": "DOC-083",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "fgv",
+      "arquivo": "2026_fgv_metodologias_ativas.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/fgv/2026_fgv_metodologias_ativas.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 197040,
+      "origem_anterior": "certificados/METODOLOGIAS_ATIVAS_Fgv.pdf"
+    },
+    {
+      "id": "DOC-084",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "fgv",
+      "arquivo": "2024_fgv_introducao_ciencia_dados.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/fgv/2024_fgv_introducao_ciencia_dados.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 200355,
+      "origem_anterior": "certificados/Fgv_introducao_a_ciencia_de_dados.pdf"
+    },
+    {
+      "id": "DOC-085",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "pucrs",
+      "arquivo": "2024_pucrs_design_centrado_usuario.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/pucrs/2024_pucrs_design_centrado_usuario.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 196608,
+      "origem_anterior": "certificados/PUCRS_Design_Centrado_no_Usuario.pdf"
+    },
+    {
+      "id": "DOC-086",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "pucrs",
+      "arquivo": "2024_pucrs_compliance_protecao_dados.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/pucrs/2024_pucrs_compliance_protecao_dados.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 196608,
+      "origem_anterior": "certificados/PUCRS_Compliance_e_Protecao_de_Dados_2024.pdf"
+    },
+    {
+      "id": "DOC-087",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "sebrae",
+      "arquivo": "2024_sebrae_solucoes_ageis.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/sebrae/2024_sebrae_solucoes_ageis.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 244983,
+      "origem_anterior": "certificados/Certificado _solucoes_ageis_0724.pdf"
+    },
+    {
+      "id": "DOC-088",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "sebrae",
+      "arquivo": "2024_sebrae_gestao_recursos_humanos.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/sebrae/2024_sebrae_gestao_recursos_humanos.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 198399,
+      "origem_anterior": "certificados/Sebrae_RH.pdf"
+    },
+    {
+      "id": "DOC-089",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "bradesco",
+      "arquivo": "2023_bradesco_microsoft_power_bi.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/bradesco/2023_bradesco_microsoft_power_bi.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 88936,
+      "origem_anterior": "certificados/ANALISE_POWER_BI_INICIANTE.pdf"
+    },
+    {
+      "id": "DOC-090",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "bradesco",
+      "arquivo": "2023_bradesco_projetos_sistemas_ti.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/bradesco/2023_bradesco_projetos_sistemas_ti.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 82890,
+      "origem_anterior": "certificados/Projetos_de_sistemas_de_ti.pdf"
+    },
+    {
+      "id": "DOC-091",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "oracle_google_outros",
+      "arquivo": "2023_oracle_java_foundations.jpg",
+      "caminho": "Dados/04_certificacoes_extensoes/oracle_google_outros/2023_oracle_java_foundations.jpg",
+      "extensao": "jpg",
+      "tamanho_bytes": 262416,
+      "origem_anterior": "certificados/Java_Foundations_certificado.jpg"
+    },
+    {
+      "id": "DOC-092",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "oracle_google_outros",
+      "arquivo": "2023_google_fundamentos_marketing_digital.jpg",
+      "caminho": "Dados/04_certificacoes_extensoes/oracle_google_outros/2023_google_fundamentos_marketing_digital.jpg",
+      "extensao": "jpg",
+      "tamanho_bytes": 1079818,
+      "origem_anterior": "certificados/Google_Marketing_Digital_certificate.jpg"
+    },
+    {
+      "id": "DOC-093",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "oracle_google_outros",
+      "arquivo": "2022_devmedia_primeiro_banco_dados_mysql.jpg",
+      "caminho": "Dados/04_certificacoes_extensoes/oracle_google_outros/2022_devmedia_primeiro_banco_dados_mysql.jpg",
+      "extensao": "jpg",
+      "tamanho_bytes": 238213,
+      "origem_anterior": "certificados/Primeiro_Banco_de_Dados_no_MySQL_DevMedia.jpg"
+    },
+    {
+      "id": "DOC-094",
+      "categoria": "04_certificacoes_extensoes",
+      "subcategoria": "oracle_google_outros",
+      "arquivo": "linkedin_learning_certificado.pdf",
+      "caminho": "Dados/04_certificacoes_extensoes/oracle_google_outros/linkedin_learning_certificado.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 224617,
+      "origem_anterior": "certificados/Certificado do LinkedIn Learning.pdf"
+    },
+    {
+      "id": "DOC-095",
+      "categoria": "05_cursos_corporativos_mackenzie",
+      "subcategoria": "obrigatorios",
+      "arquivo": "2026_mackenzie_ambientacao_mackenzie.pdf",
+      "caminho": "Dados/05_cursos_corporativos_mackenzie/2026_mackenzie_ambientacao_mackenzie.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 438917,
+      "origem_anterior": "certificados_mackenzie/CURSOS_OBRIGATORIOS/Ambientação Mackenzie.pdf"
+    },
+    {
+      "id": "DOC-096",
+      "categoria": "05_cursos_corporativos_mackenzie",
+      "subcategoria": "obrigatorios",
+      "arquivo": "2026_mackenzie_codigo_etica.pdf",
+      "caminho": "Dados/05_cursos_corporativos_mackenzie/2026_mackenzie_codigo_etica.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 438907,
+      "origem_anterior": "certificados_mackenzie/CURSOS_OBRIGATORIOS/Código de ética.pdf"
+    },
+    {
+      "id": "DOC-097",
+      "categoria": "05_cursos_corporativos_mackenzie",
+      "subcategoria": "obrigatorios",
+      "arquivo": "2026_mackenzie_gestao_senhas_seguras.pdf",
+      "caminho": "Dados/05_cursos_corporativos_mackenzie/2026_mackenzie_gestao_senhas_seguras.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 438910,
+      "origem_anterior": "certificados_mackenzie/CURSOS_OBRIGATORIOS/Gestão de senhas seguras.pdf"
+    },
+    {
+      "id": "DOC-098",
+      "categoria": "05_cursos_corporativos_mackenzie",
+      "subcategoria": "obrigatorios",
+      "arquivo": "2026_mackenzie_lgpd_protecao_dados.pdf",
+      "caminho": "Dados/05_cursos_corporativos_mackenzie/2026_mackenzie_lgpd_protecao_dados.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 438917,
+      "origem_anterior": "certificados_mackenzie/CURSOS_OBRIGATORIOS/LGPD Lei Geral de Proteção de Dados.pdf"
+    },
+    {
+      "id": "DOC-099",
+      "categoria": "05_cursos_corporativos_mackenzie",
+      "subcategoria": "obrigatorios",
+      "arquivo": "2026_mackenzie_nossa_identidade.pdf",
+      "caminho": "Dados/05_cursos_corporativos_mackenzie/2026_mackenzie_nossa_identidade.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 438912,
+      "origem_anterior": "certificados_mackenzie/CURSOS_OBRIGATORIOS/Nossa identidade.pdf"
+    },
+    {
+      "id": "DOC-100",
+      "categoria": "05_cursos_corporativos_mackenzie",
+      "subcategoria": "obrigatorios",
+      "arquivo": "2026_mackenzie_o_mackenzista.pdf",
+      "caminho": "Dados/05_cursos_corporativos_mackenzie/2026_mackenzie_o_mackenzista.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 438890,
+      "origem_anterior": "certificados_mackenzie/CURSOS_OBRIGATORIOS/O mackenzista.pdf"
+    },
+    {
+      "id": "DOC-101",
+      "categoria": "05_cursos_corporativos_mackenzie",
+      "subcategoria": "obrigatorios",
+      "arquivo": "2026_mackenzie_o_que_e_compliance.pdf",
+      "caminho": "Dados/05_cursos_corporativos_mackenzie/2026_mackenzie_o_que_e_compliance.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 438911,
+      "origem_anterior": "certificados_mackenzie/CURSOS_OBRIGATORIOS/O que é compliance.pdf"
+    },
+    {
+      "id": "DOC-102",
+      "categoria": "05_cursos_corporativos_mackenzie",
+      "subcategoria": "obrigatorios",
+      "arquivo": "2026_mackenzie_prevencao_assedio_trabalho.pdf",
+      "caminho": "Dados/05_cursos_corporativos_mackenzie/2026_mackenzie_prevencao_assedio_trabalho.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 438924,
+      "origem_anterior": "certificados_mackenzie/CURSOS_OBRIGATORIOS/Prevenção contra o assédio no trabalho.pdf"
+    },
+    {
+      "id": "DOC-103",
+      "categoria": "05_cursos_corporativos_mackenzie",
+      "subcategoria": "obrigatorios",
+      "arquivo": "2026_mackenzie_programa_inclusao.pdf",
+      "caminho": "Dados/05_cursos_corporativos_mackenzie/2026_mackenzie_programa_inclusao.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 438919,
+      "origem_anterior": "certificados_mackenzie/CURSOS_OBRIGATORIOS/Programa Mackenzie de inclusão.pdf"
+    },
+    {
+      "id": "DOC-104",
+      "categoria": "05_cursos_corporativos_mackenzie",
+      "subcategoria": "obrigatorios",
+      "arquivo": "2026_mackenzie_protocolo_higienizacao_maos.pdf",
+      "caminho": "Dados/05_cursos_corporativos_mackenzie/2026_mackenzie_protocolo_higienizacao_maos.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 438920,
+      "origem_anterior": "certificados_mackenzie/CURSOS_OBRIGATORIOS/Protocolo de higienização das mãos.pdf"
+    },
+    {
+      "id": "DOC-105",
+      "categoria": "05_cursos_corporativos_mackenzie",
+      "subcategoria": "obrigatorios",
+      "arquivo": "2026_mackenzie_seguranca_dados_conformidade.pdf",
+      "caminho": "Dados/05_cursos_corporativos_mackenzie/2026_mackenzie_seguranca_dados_conformidade.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 438916,
+      "origem_anterior": "certificados_mackenzie/CURSOS_OBRIGATORIOS/Segurança de dados e conformidade.pdf"
+    },
+    {
+      "id": "DOC-106",
+      "categoria": "05_cursos_corporativos_mackenzie",
+      "subcategoria": "obrigatorios",
+      "arquivo": "2026_mackenzie_seguranca_medicina_trabalho.pdf",
+      "caminho": "Dados/05_cursos_corporativos_mackenzie/2026_mackenzie_seguranca_medicina_trabalho.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 438915,
+      "origem_anterior": "certificados_mackenzie/CURSOS_OBRIGATORIOS/Segurança e medicina no trabalho.pdf"
+    },
+    {
+      "id": "DOC-107",
+      "categoria": "05_cursos_corporativos_mackenzie",
+      "subcategoria": "obrigatorios",
+      "arquivo": "2026_mackenzie_seguranca_home_office.pdf",
+      "caminho": "Dados/05_cursos_corporativos_mackenzie/2026_mackenzie_seguranca_home_office.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 438911,
+      "origem_anterior": "certificados_mackenzie/CURSOS_OBRIGATORIOS/Segurança no home office.pdf"
+    },
+    {
+      "id": "DOC-108",
+      "categoria": "06_voluntariado",
+      "subcategoria": "esf",
+      "arquivo": "2025_esf_voluntariado_docente_dev_web.pdf",
+      "caminho": "Dados/06_voluntariado/2025_esf_voluntariado_docente_dev_web.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 704423,
+      "origem_anterior": "certificados/certificado_voluntariado_esf_minoru_yamanaka.pdf"
+    },
+    {
+      "id": "DOC-109",
+      "categoria": "06_voluntariado",
+      "subcategoria": "tdcsp",
+      "arquivo": "2024_tdcsp_voluntariado_hub_carreiras.pdf",
+      "caminho": "Dados/06_voluntariado/2024_tdcsp_voluntariado_hub_carreiras.pdf",
+      "extensao": "pdf",
+      "tamanho_bytes": 758398,
+      "origem_anterior": "certificados/certificados_TDCSP_24.pdf"
+    },
+    {
+      "id": "DOC-110",
+      "categoria": "07_midia",
+      "subcategoria": "perfil",
+      "arquivo": "perfil_principal.jpg",
+      "caminho": "Dados/07_midia/perfil/perfil_principal.jpg",
+      "extensao": "jpg",
+      "tamanho_bytes": 23745,
+      "origem_anterior": "img/perfil2.jpg"
+    },
+    {
+      "id": "DOC-111",
+      "categoria": "07_midia",
+      "subcategoria": "perfil",
+      "arquivo": "perfil_alternativo.jpg",
+      "caminho": "Dados/07_midia/perfil/perfil_alternativo.jpg",
+      "extensao": "jpg",
+      "tamanho_bytes": 15574,
+      "origem_anterior": "img/perfil.jpg"
+    },
+    {
+      "id": "DOC-112",
+      "categoria": "07_midia",
+      "subcategoria": "perfil",
+      "arquivo": "site_preview.png",
+      "caminho": "Dados/07_midia/perfil/site_preview.png",
+      "extensao": "png",
+      "tamanho_bytes": 77026,
+      "origem_anterior": "img/site.png"
+    },
+    {
+      "id": "DOC-113",
+      "categoria": "07_midia",
+      "subcategoria": "icones",
+      "arquivo": "icone_github.svg",
+      "caminho": "Dados/07_midia/icones/icone_github.svg",
+      "extensao": "svg",
+      "tamanho_bytes": 629,
+      "origem_anterior": "img/github.svg"
+    },
+    {
+      "id": "DOC-114",
+      "categoria": "07_midia",
+      "subcategoria": "icones",
+      "arquivo": "icone_linkedin.svg",
+      "caminho": "Dados/07_midia/icones/icone_linkedin.svg",
+      "extensao": "svg",
+      "tamanho_bytes": 1429,
+      "origem_anterior": "img/linkedin.svg"
+    },
+    {
+      "id": "DOC-115",
+      "categoria": "07_midia",
+      "subcategoria": "icones",
+      "arquivo": "icone_youtube.svg",
+      "caminho": "Dados/07_midia/icones/icone_youtube.svg",
+      "extensao": "svg",
+      "tamanho_bytes": 450,
+      "origem_anterior": "img/youtube.svg"
+    }
+  ]
+}

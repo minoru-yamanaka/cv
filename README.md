@@ -1,6 +1,6 @@
 # [Portfólio  | Currículo](https://minoru-yamanaka.github.io/cv/)
 
-![site](img/site.png)
+![site](Dados/07_midia/perfil/site_preview.png)
 
 ## Descrição
 Este é o código-fonte de um portfólio pessoal, que inclui informações sobre educação, habilidades, interesses e experiência profissional de Minoru Yamanaka.
@@ -12,11 +12,12 @@ Este é o código-fonte de um portfólio pessoal, que inclui informações sobre
 - Git Pages
 
 ## Estrutura do Projeto
-O projeto está organizado em arquivos HTML e CSS. A estrutura é a seguinte:
+O projeto está organizado como um site estático conectado a um repositório documental centralizado (`Dados/`):
 
-- **index.html**: Página inicial que contém informações pessoais, como foto, nome, habilidades, formação e interesses.
-- **index.css**: Arquivo CSS que estiliza a página inicial.
-- **img**: Pasta contendo imagem utilizada no projeto.
+- **index.html**: Página inicial que contém informações pessoais, formação, certificações, busca interativa e mini janela de visualização.
+- **index.css**: Arquivo CSS que estiliza o layout em tema terminal responsivo e os componentes modais.
+- **index.js**: Script responsável pela pesquisa em tempo real, mini janela de certificados/currículos e painéis interativos do menu.
+- **Dados/**: Repositório central de informações organizado hierarquicamente por categorias (`01_curriculos` a `07_midia`), acompanhado do catálogo [`Dados/catalogo.json`](Dados/catalogo.json).
 
 ## Instruções de Uso
 1. Faça o clone ou download do repositório.
