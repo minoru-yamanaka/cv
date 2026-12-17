@@ -395,25 +395,34 @@ function initCertificateModal() {
                             </div>
                             <button type="button" class="mini-btn mini-btn-sm" data-copy="${phoneDisplay}">[ Copiar ]</button>
                         </div>
+                        <div class="mini-page-actions mini-channels-actions">
+                            <button type="button" id="mini-send-gmail" class="mini-btn mini-btn-primary">[ Gmail ]</button>
+                            <button type="button" id="mini-send-outlook" class="mini-btn mini-btn-primary">[ Outlook ]</button>
+                            <button type="button" id="mini-send-whatsapp" class="mini-btn mini-btn-primary">[ WhatsApp ]</button>
+                        </div>
                     </div>
                 </div>
 
                 <div class="mini-page-section">
                     <h5 class="mini-page-section-title">&gt; Enviar Mensagem Rápida</h5>
-                    <form class="mini-form" id="mini-email-form">
+                    <form class="mini-form" id="mini-email-form" action="https://api.web3forms.com/submit" method="POST">
+                        <input type="hidden" name="access_key" value="b44f209f-ad5f-468c-ad83-0254209d08b8">
                         <label>
-                            Assunto
-                            <input type="text" id="mini-email-subject" placeholder="Ex.: Oportunidade em Análise de Dados / Gestão de Projetos" />
+                            Nome
+                            <input type="text" id="mini-form-name" name="name" placeholder="Seu nome" required />
+                        </label>
+                        <label>
+                            E-mail
+                            <input type="email" id="mini-form-email" name="email" placeholder="seuemail@exemplo.com" required />
                         </label>
                         <label>
                             Mensagem
-                            <textarea id="mini-email-body" placeholder="Escreva sua mensagem aqui..."></textarea>
+                            <textarea id="mini-form-message" name="message" placeholder="Escreva sua mensagem aqui..." required></textarea>
                         </label>
                         <div class="mini-page-actions">
-                            <button type="button" id="mini-send-gmail" class="mini-btn mini-btn-primary">[ Gmail ]</button>
-                            <button type="button" id="mini-send-outlook" class="mini-btn mini-btn-primary">[ Outlook ]</button>
-                            <button type="button" id="mini-send-whatsapp" class="mini-btn mini-btn-primary">[ WhatsApp ]</button>
+                            <button type="submit" id="mini-form-submit" class="mini-btn mini-btn-primary">[ Enviar Mensagem ]</button>
                         </div>
+                        <div id="mini-form-status" class="mini-form-status search-hidden" role="status" aria-live="polite"></div>
                     </form>
                 </div>
             </div>
@@ -421,17 +430,19 @@ function initCertificateModal() {
         viewerPanel.classList.remove('search-hidden');
         bindCopyButtons(viewerPanel);
 
-        function getEmailDraft() {
+        function getContactDraft() {
+            const name = (viewerPanel.querySelector('#mini-form-name')?.value || '').trim();
+            const message = (viewerPanel.querySelector('#mini-form-message')?.value || '').trim();
             return {
-                subject: (viewerPanel.querySelector('#mini-email-subject')?.value || '').trim(),
-                body: (viewerPanel.querySelector('#mini-email-body')?.value || '').trim()
+                subject: name ? `Contato via CV - ${name}` : 'Contato via CV - Minoru Yamanaka',
+                body: message
             };
         }
 
         const gmailBtn = viewerPanel.querySelector('#mini-send-gmail');
         if (gmailBtn) {
             gmailBtn.addEventListener('click', () => {
-                const { subject, body } = getEmailDraft();
+                const { subject, body } = getContactDraft();
                 const params = new URLSearchParams({
                     view: 'cm',
                     fs: '1',
@@ -446,7 +457,7 @@ function initCertificateModal() {
         const outlookBtn = viewerPanel.querySelector('#mini-send-outlook');
         if (outlookBtn) {
             outlookBtn.addEventListener('click', () => {
-                const { subject, body } = getEmailDraft();
+                const { subject, body } = getContactDraft();
                 const params = new URLSearchParams({
                     to: emailAddress
                 });
@@ -459,19 +470,50 @@ function initCertificateModal() {
         const whatsappBtn = viewerPanel.querySelector('#mini-send-whatsapp');
         if (whatsappBtn) {
             whatsappBtn.addEventListener('click', () => {
-                const { subject, body } = getEmailDraft();
-                const text = [subject, body].filter(Boolean).join('\n\n');
-                const targetUrl = text ? `${whatsappUrl}?text=${encodeURIComponent(text)}` : whatsappUrl;
+                const { body } = getContactDraft();
+                const targetUrl = body ? `${whatsappUrl}?text=${encodeURIComponent(body)}` : whatsappUrl;
                 window.open(targetUrl, '_blank', 'noopener,noreferrer');
             });
         }
 
         const emailForm = viewerPanel.querySelector('#mini-email-form');
+        const formStatus = viewerPanel.querySelector('#mini-form-status');
+        const submitBtn = viewerPanel.querySelector('#mini-form-submit');
+
         if (emailForm) {
-            emailForm.addEventListener('submit', (ev) => {
+            emailForm.addEventListener('submit', async (ev) => {
                 ev.preventDefault();
-                if (gmailBtn) {
-                    gmailBtn.focus();
+                if (!formStatus || !submitBtn) return;
+
+                const originalBtnText = submitBtn.textContent;
+                submitBtn.disabled = true;
+                submitBtn.textContent = '[ Enviando... ]';
+                formStatus.textContent = '[+] Enviando mensagem...';
+                formStatus.className = 'mini-form-status';
+
+                try {
+                    const formData = new FormData(emailForm);
+                    const response = await fetch(emailForm.action, {
+                        method: 'POST',
+                        body: formData,
+                        headers: { Accept: 'application/json' }
+                    });
+                    const data = await response.json();
+
+                    if (response.ok && data.success) {
+                        formStatus.textContent = '[✓] Mensagem enviada com sucesso!';
+                        formStatus.classList.add('is-success');
+                        emailForm.reset();
+                    } else {
+                        formStatus.textContent = `[!] Erro ao enviar: ${data.message || 'tente novamente.'}`;
+                        formStatus.classList.add('is-error');
+                    }
+                } catch (err) {
+                    formStatus.textContent = '[!] Não foi possível enviar agora. Verifique sua conexão ou use Gmail, Outlook ou WhatsApp acima.';
+                    formStatus.classList.add('is-error');
+                } finally {
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = originalBtnText;
                 }
             });
         }

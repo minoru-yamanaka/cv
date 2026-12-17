@@ -1252,6 +1252,34 @@ body.modal-open {
     color: #888;
 }
 
+.mini-channels-actions {
+    margin-top: 4px;
+}
+
+.mini-page button.mini-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.mini-form-status {
+    font-size: 13px;
+    padding: 8px 10px;
+    border-radius: 4px;
+    border: 1px dashed #2b2b2b;
+    background: #0d0d0d;
+    color: #ccc;
+}
+
+.mini-form-status.is-success {
+    border-color: #5BBE42;
+    color: #5BBE42;
+}
+
+.mini-form-status.is-error {
+    border-color: #ff5f56;
+    color: #ff5f56;
+}
+
 @media (max-width: 768px) {
     .cert-modal-overlay {
         padding: 12px;
